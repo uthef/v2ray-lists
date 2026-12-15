@@ -521,4 +521,3 @@ vless://22447f23-cd59-4539-8b2d-2835bb626347@45.128.131.10:443?security=reality&
 vless://5370cb8c-4d43-4544-b162-f6975fd406b5@87.121.47.47:443?security=reality&fp=firefox&pbk=k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ&sid=c44bcdb731f12c41&sni=static.yandex.net#🇦🇲 Армения
 vless://79a7fdb0-0897-4319-978b-c782620e45ef@81.94.148.76:443?type=ws&security=tls&fp=firefox&sni=81.94.148.76&host=81.94.148.76#🇷🇺 Россия
 vless://a54096e6-56b7-4844-a226-e6041d1881da@78.159.245.208:443?type=ws&security=tls&fp=firefox&sni=msk-unitedstates.avara.fit#🇷🇺 Россия
-vless://b18db0e7-ade6-404b-95fa-c6c6f8dab79f@yc-de.usel.pro:443?type=xhttp&security=tls&fp=firefox&sni=yc-de.usel.pro&path=/media/library/objects/&host=yc-de.usel.pro&mode=packet-up&extra={#cfg-519
