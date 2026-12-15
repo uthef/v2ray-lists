@@ -1,0 +1,28 @@
+{
+  "last_global_update": "23:41 | 15.12.2026",
+  "files": {
+    "mtproto": {
+      "white_count": 0,
+      "black_count": 642,
+      "updated": "23:41 | 15.12.2026"
+    }
+  },
+  "configs": {
+    "black": {
+      "count": 519,
+      "updated": "23:41 | 15.12.2026"
+    },
+    "black_lte": {
+      "count": 519,
+      "updated": "23:41 | 15.12.2026"
+    },
+    "white_full": {
+      "count": 64,
+      "updated": "23:41 | 15.12.2026"
+    },
+    "white_lite": {
+      "count": 64,
+      "updated": "23:41 | 15.12.2026"
+    }
+  }
+}

@@ -1,0 +1,1008 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+ipv6: false
+proxies:
+- name: 🇷🇺 Россия VLESS-185.86.147.158-001
+  type: vless
+  server: 185.86.147.158
+  port: 443
+  uuid: c3696d6e-a57c-4cee-9ce8-0f1bfa5d223e
+  udp: true
+  encryption: none
+  tls: true
+  servername: portal.rerowros.ru
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /rgws?x=varris2
+    headers:
+      Host: portal.rerowros.ru
+- name: 🇷🇺 Россия VLESS-95.129.236.171-002
+  type: vless
+  server: 95.129.236.171
+  port: 443
+  uuid: fda22ef1-d918-4351-958d-5262c6ea1f47
+  udp: true
+  encryption: none
+  tls: true
+  servername: start.console.pc-club.app
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /videos/session/mp4
+    headers:
+      Host: start.console.pc-club.app
+- name: 🇺🇸 США VLESS-5.8.93.203-003
+  type: vless
+  server: 5.8.93.203
+  port: 443
+  uuid: c1f13264-e96a-4e20-b134-daabb04c9481
+  udp: true
+  encryption: none
+  tls: true
+  servername: www.worldoftanks.eu
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  network: xhttp
+  reality-opts:
+    public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+- name: 🇷🇺 Россия VLESS-46.243.232.100-004
+  type: vless
+  server: 46.243.232.100
+  port: 2083
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  udp: true
+  encryption: none
+  tls: true
+  servername: warmgull.com
+  client-fingerprint: firefox
+  network: xhttp
+- name: 🇷🇺 Россия VLESS-95.129.236.171-005
+  type: vless
+  server: 95.129.236.171
+  port: 443
+  uuid: 3eb28e94-7137-4597-9cc1-e54481ca1f52
+  udp: true
+  encryption: none
+  tls: true
+  servername: gateway.console.pc-club.app
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /gateway/v1/ws/b038b793ebe4ef7320568c1fd590fd31
+    headers:
+      Host: gateway.console.pc-club.app
+- name: 🇷🇺 Россия VLESS-188.225.27.89-006
+  type: vless
+  server: 188.225.27.89
+  port: 443
+  uuid: f13e6c02-b466-4ff5-a374-b10fd906236d
+  udp: true
+  encryption: none
+  tls: true
+  servername: spot.dataconflux.org
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: tSpTkVBbCXfcjIFFiL6Vty7DeCagNJVDoc0oybw1rGw
+    short-id: 02c3c84909d66ef9
+- name: 🇷🇺 Россия VLESS-46.243.234.101-007
+  type: vless
+  server: 46.243.234.101
+  port: 445
+  uuid: 37af0181-5598-4aad-a040-d926bcb65757
+  udp: true
+  encryption: none
+  tls: true
+  servername: passport.yandex.ru
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
+  reality-opts:
+    public-key: VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA
+- name: 🇷🇺 Россия VLESS-46.243.232.100-008
+  type: vless
+  server: 46.243.232.100
+  port: 2083
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
+  udp: true
+  encryption: none
+  tls: true
+  servername: warmgull.com
+  client-fingerprint: firefox
+  network: xhttp
+- name: 🇷🇺 Россия VLESS-185.86.145.79-009
+  type: vless
+  server: 185.86.145.79
+  port: 443
+  uuid: fdebe28e-ea0e-42ee-bbff-0ed1f5eaab07
+  udp: true
+  encryption: none
+  tls: true
+  servername: planmark.pro
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /catalog/feed/w7n367HyWHKu
+- name: 🇷🇺 Россия VLESS-81.94.148.76-010
+  type: vless
+  server: 81.94.148.76
+  port: 443
+  uuid: 6b93f3e0-39f5-41b6-8acd-f42ebc83ca1d
+  udp: true
+  encryption: none
+  tls: true
+  servername: 81.94.148.76
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /useraction/metrics/7d59a48ab1bc/
+    headers:
+      Host: 81.94.148.76
+- name: 🇷🇺 Россия VLESS-95.129.236.155-011
+  type: vless
+  server: 95.129.236.155
+  port: 443
+  uuid: 3eb28e94-7137-4597-9cc1-e54481ca1f52
+  udp: true
+  encryption: none
+  tls: true
+  servername: start.re-all.app
+  client-fingerprint: edge
+  network: ws
+  ws-opts:
+    path: /gateway/v1/ws/664a6330e44c11cef47aba817f840caa
+    headers:
+      Host: start.re-all.app
+- name: 🇷🇺 Россия VLESS-95.129.236.54-012
+  type: vless
+  server: 95.129.236.54
+  port: 443
+  uuid: 3eb28e94-7137-4597-9cc1-e54481ca1f52
+  udp: true
+  encryption: none
+  tls: true
+  servername: lk.nehtar.online
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /gateway/v1/ws/664a6330e44c11cef47aba817f840caa
+    headers:
+      Host: lk.nehtar.online
+- name: 🇷🇺 Россия VLESS-46.243.234.101-013
+  type: vless
+  server: 46.243.234.101
+  port: 445
+  uuid: 37af0181-5598-4aad-a040-d926bcb65757
+  udp: true
+  encryption: none
+  tls: true
+  servername: passport.yandex.ru
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
+  reality-opts:
+    public-key: VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA
+- name: 🇷🇺 Россия VLESS-185.86.145.55-014
+  type: vless
+  server: 185.86.145.55
+  port: 7450
+  uuid: 9f297484-8d2d-4c20-a57b-7c86926cd6bd
+  udp: true
+  encryption: none
+  tls: true
+  servername: r24m.static-s3.org
+  client-fingerprint: edge
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: om-wv40q626f8mwrjtEjm8QXockSuWa5E-nOC0uqwys
+    short-id: 273d1614ed28a3b5
+- name: 🇸🇬 Сингапур VLESS-140.245.120.16-015
+  type: vless
+  server: 140.245.120.16
+  port: 443
+  uuid: 92d67828-4c56-4795-af5a-f387651380dc
+  udp: true
+  encryption: none
+  tls: true
+  servername: trackydev.site
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    headers:
+      Host: trackydev.site
+- name: 🇷🇺 Россия VLESS-37.139.40.128-016
+  type: vless
+  server: 37.139.40.128
+  port: 443
+  uuid: e598c27d-3a29-4e29-83bb-58f0feb7a0c1
+  udp: true
+  encryption: none
+  tls: true
+  servername: notes128.gazette.help
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /api/notes/v128-de
+    headers:
+      Host: notes128.gazette.help
+- name: 🇷🇺 Россия VLESS-37.139.40.128-017
+  type: vless
+  server: 37.139.40.128
+  port: 443
+  uuid: ffa07fbb-a027-40ce-a857-a73a1c2ead8b
+  udp: true
+  encryption: none
+  tls: true
+  servername: notes128.gazette.help
+  client-fingerprint: qq
+  network: ws
+  ws-opts:
+    path: /api/notes/v128-fi
+    headers:
+      Host: notes128.gazette.help
+- name: 🇫🇷 Франция VLESS-89.208.113.16-018
+  type: vless
+  server: 89.208.113.16
+  port: 443
+  uuid: adce7c2a-3191-49ae-b61c-9b8258ea1b0e
+  udp: true
+  encryption: none
+  tls: false
+  servername: ''
+  client-fingerprint: chrome
+- name: 🇷🇺 Россия VLESS-79.174.92.188-019
+  type: vless
+  server: 79.174.92.188
+  port: 555
+  uuid: f4808691-f4f7-43ca-9282-76efcb2cb610
+  udp: true
+  encryption: none
+  tls: true
+  servername: 1.4.8.8
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+    short-id: db04ce8bdb8900f1
+- name: 🇷🇺 Россия VLESS-37.139.40.128-020
+  type: vless
+  server: 37.139.40.128
+  port: 443
+  uuid: ffa07fbb-a027-40ce-a857-a73a1c2ead8b
+  udp: true
+  encryption: none
+  tls: true
+  servername: notes128.gazette.help
+  client-fingerprint: ios
+  network: ws
+  ws-opts:
+    path: /api/notes/v128-fi
+    headers:
+      Host: notes128.gazette.help
+- name: 🇷🇺 Россия VLESS-37.139.40.128-021
+  type: vless
+  server: 37.139.40.128
+  port: 443
+  uuid: ffa07fbb-a027-40ce-a857-a73a1c2ead8b
+  udp: true
+  encryption: none
+  tls: true
+  servername: notes128.gazette.help
+  client-fingerprint: android
+  network: ws
+  ws-opts:
+    path: /api/notes/v128-fi
+    headers:
+      Host: notes128.gazette.help
+- name: 🇷🇺 Россия VLESS-78.159.245.208-022
+  type: vless
+  server: 78.159.245.208
+  port: 443
+  uuid: 42e1176d-919e-443d-b9b3-e16df48df83f
+  udp: true
+  encryption: none
+  tls: true
+  servername: msk-unitedstates.avara.fit
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /api/v1/stream/telemetry
+- name: 🇫🇷 Франция VLESS-109.120.179.99-023
+  type: vless
+  server: 109.120.179.99
+  port: 443
+  uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
+  udp: true
+  encryption: none
+  tls: true
+  servername: sni.111000.indevs.in
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /?Telegram🇨🇳@WangCai2=
+    headers:
+      Host: sni.111000.indevs.in
+- name: 🇷🇺 Россия VLESS-37.139.40.128-024
+  type: vless
+  server: 37.139.40.128
+  port: 443
+  uuid: ffa07fbb-a027-40ce-a857-a73a1c2ead8b
+  udp: true
+  encryption: none
+  tls: true
+  servername: notes128.gazette.help
+  client-fingerprint: edge
+  network: ws
+  ws-opts:
+    path: /api/notes/v128-fi
+    headers:
+      Host: notes128.gazette.help
+- name: 🇷🇺 Россия VLESS-37.139.40.128-025
+  type: vless
+  server: 37.139.40.128
+  port: 443
+  uuid: ffa07fbb-a027-40ce-a857-a73a1c2ead8b
+  udp: true
+  encryption: none
+  tls: true
+  servername: notes128.gazette.help
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /api/notes/v128-fi
+    headers:
+      Host: notes128.gazette.help
+- name: 🇷🇺 Россия VLESS-37.139.40.128-026
+  type: vless
+  server: 37.139.40.128
+  port: 443
+  uuid: ffa07fbb-a027-40ce-a857-a73a1c2ead8b
+  udp: true
+  encryption: none
+  tls: true
+  servername: notes128.gazette.help
+  client-fingerprint: safari
+  network: ws
+  ws-opts:
+    path: /api/notes/v128-fi
+    headers:
+      Host: notes128.gazette.help
+- name: 🇷🇺 Россия VLESS-37.139.40.128-027
+  type: vless
+  server: 37.139.40.128
+  port: 443
+  uuid: c5737711-8e8e-4338-a27a-c83c06ece413
+  udp: true
+  encryption: none
+  tls: true
+  servername: notes128.gazette.help
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /api/notes/v128-fi
+    headers:
+      Host: notes128.gazette.help
+- name: 🇷🇺 Россия VLESS-212.109.218.189-028
+  type: vless
+  server: 212.109.218.189
+  port: 443
+  uuid: 83c44052-7b61-4b4e-8e23-7f7e27c6ce16
+  udp: true
+  encryption: none
+  tls: true
+  servername: www.lenovo.com
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: HptpbUtBYzM5JPdWO-wbN9oyv8_J9xkI_f7kU75E0RE
+    short-id: 0c203e78519eb899
+- name: 🇷🇺 Россия VLESS-138.16.179.59-029
+  type: vless
+  server: 138.16.179.59
+  port: 443
+  uuid: 3eb28e94-7137-4597-9cc1-e54481ca1f52
+  udp: true
+  encryption: none
+  tls: true
+  servername: rumicro358.grizpliz.am
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: tDZuEbMjpawqZP8c9PJFE8Khy2UAtqd1Ry6FBAT-mXU
+    short-id: c93414695e171536
+- name: 🇷🇺 Россия VLESS-91.215.43.248-030
+  type: vless
+  server: 91.215.43.248
+  port: 443
+  uuid: a5893c8b-28a2-4947-9a1c-708db25506c3
+  udp: true
+  encryption: none
+  tls: true
+  servername: my.kempekl.online
+  client-fingerprint: safari
+  network: ws
+  ws-opts:
+    path: /gateway/v1/ws/a64eb463966ba9c4bfd628f1de0362ae
+    headers:
+      Host: my.kempekl.online
+- name: 🇷🇺 Россия VLESS-91.215.43.248-031
+  type: vless
+  server: 91.215.43.248
+  port: 443
+  uuid: a5893c8b-28a2-4947-9a1c-708db25506c3
+  udp: true
+  encryption: none
+  tls: true
+  servername: my.kempekl.online
+  client-fingerprint: qq
+  network: ws
+  ws-opts:
+    path: /gateway/v1/ws/a64eb463966ba9c4bfd628f1de0362ae
+    headers:
+      Host: my.kempekl.online
+- name: 🇷🇺 Россия VLESS-91.215.43.248-032
+  type: vless
+  server: 91.215.43.248
+  port: 443
+  uuid: a5893c8b-28a2-4947-9a1c-708db25506c3
+  udp: true
+  encryption: none
+  tls: true
+  servername: my.kempekl.online
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /gateway/v1/ws/a64eb463966ba9c4bfd628f1de0362ae
+    headers:
+      Host: my.kempekl.online
+- name: 🇷🇺 Россия VLESS-91.215.43.248-033
+  type: vless
+  server: 91.215.43.248
+  port: 443
+  uuid: a5893c8b-28a2-4947-9a1c-708db25506c3
+  udp: true
+  encryption: none
+  tls: true
+  servername: my.kempekl.online
+  client-fingerprint: ios
+  network: ws
+  ws-opts:
+    path: /gateway/v1/ws/a64eb463966ba9c4bfd628f1de0362ae
+    headers:
+      Host: my.kempekl.online
+- name: 🇷🇺 Россия VLESS-91.215.43.248-034
+  type: vless
+  server: 91.215.43.248
+  port: 443
+  uuid: a5893c8b-28a2-4947-9a1c-708db25506c3
+  udp: true
+  encryption: none
+  tls: true
+  servername: my.kempekl.online
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /gateway/v1/ws/a64eb463966ba9c4bfd628f1de0362ae
+    headers:
+      Host: my.kempekl.online
+- name: 🇷🇺 Россия VLESS-91.215.43.248-035
+  type: vless
+  server: 91.215.43.248
+  port: 443
+  uuid: a5893c8b-28a2-4947-9a1c-708db25506c3
+  udp: true
+  encryption: none
+  tls: true
+  servername: my.kempekl.online
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /gateway/v1/ws/a64eb463966ba9c4bfd628f1de0362ae
+    headers:
+      Host: my.kempekl.online
+- name: 🇷🇺 Россия VLESS-109.248.239.208-036
+  type: vless
+  server: 109.248.239.208
+  port: 443
+  uuid: 0ee37a27-ce91-03e9-8861-03a55aad1b40
+  udp: true
+  encryption: none
+  tls: true
+  servername: mail.google.com
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: gmlobgQrH81aq95COCkQwq-okFbOPxTFQkwx0_7ORVA
+    short-id: df52bcc58115a930
+- name: 🇺🇸 США SS-92.113.194.9-037
+  type: ss
+  server: 92.113.194.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇪 Ирландия SS-63.34.20.109-038
+  type: ss
+  server: 63.34.20.109
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  udp: true
+- name: 🇷🇺 Россия VLESS-95.129.236.155-039
+  type: vless
+  server: 95.129.236.155
+  port: 443
+  uuid: 3eb28e94-7137-4597-9cc1-e54481ca1f52
+  udp: true
+  encryption: none
+  tls: true
+  servername: start.re-all.app
+  client-fingerprint: edge
+  network: ws
+  ws-opts:
+    path: /gateway/v1/ws/664a6330e44c11cef47aba817f840caa
+    headers:
+      Host: start.re-all.app
+- name: 🇺🇸 США SS-38.99.82.34-040
+  type: ss
+  server: 38.99.82.34
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: TyWIy6paiFUX
+  udp: true
+- name: 🇺🇸 США SS-108.181.88.2-041
+  type: ss
+  server: 108.181.88.2
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: 6yzcGxLalx0T
+  udp: true
+- name: 🇺🇸 США SS-142.214.215.218-042
+  type: ss
+  server: 142.214.215.218
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇦 Канада SS-134.195.198.163-043
+  type: ss
+  server: 134.195.198.163
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: PmCqK98WqhSC
+  udp: true
+- name: 🇺🇸 США SS-67.220.73.247-044
+  type: ss
+  server: 67.220.73.247
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: DGjtV63aPW3E
+  udp: true
+- name: 🇺🇸 США SS-108.181.133.138-045
+  type: ss
+  server: 108.181.133.138
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: H12pAAJYL
+  udp: true
+- name: 🇷🇺 Россия VLESS-157.22.192.233-046
+  type: vless
+  server: 157.22.192.233
+  port: 443
+  uuid: 235235d8-698d-4d1e-8174-f81d8ec0991d
+  udp: true
+  encryption: none
+  tls: true
+  servername: www.wildberries.ru
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: H-qLz5id6T1EZqkQfiLR4L313-UdNuNq30Dw5uT-sjI
+    short-id: 843f1527bf032568
+- name: 🇷🇺 Россия VLESS-91.184.245.41-047
+  type: vless
+  server: 91.184.245.41
+  port: 443
+  uuid: 3eb28e94-7137-4597-9cc1-e54481ca1f52
+  udp: true
+  encryption: none
+  tls: true
+  servername: rumicro380.grizpliz.am
+  client-fingerprint: qq
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: DKgTJdvpLrP_EHgMI5CQtnEaWd76ZnyMmLuylaaV3mE
+    short-id: 51ca51496348ae77
+- name: 🇷🇺 Россия VLESS-87.242.95.122-048
+  type: vless
+  server: 87.242.95.122
+  port: 443
+  uuid: a88ea8bf-7001-4e29-a9bb-379f6778195c
+  udp: true
+  encryption: none
+  tls: true
+  servername: 87.242.95.122
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  network: grpc
+  grpc-opts:
+    grpc-service-name: /v1/segment/9f3c1a7be04d2856/Tun|Fetch
+  reality-opts:
+    public-key: Ju_5v-rynUwHXyMxi6hW_mYtS6VhKVKXIS_hETsVVE4
+    short-id: 1a90ff47cb2e6d08
+- name: 🇯🇵 Япония SS-47.74.9.21-049
+  type: ss
+  server: 47.74.9.21
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇺🇸 США VLESS-179.253.95.204-050
+  type: vless
+  server: 179.253.95.204
+  port: 17443
+  uuid: 9bd29120-f63d-45ae-afb0-cce55411f3ea
+  udp: true
+  encryption: none
+  tls: true
+  servername: ligastavok.ru
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  network: xhttp
+  reality-opts:
+    public-key: kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10
+    short-id: f28145401b4f633a
+- name: 🇷🇺 Россия VLESS-109.172.89.87-051
+  type: vless
+  server: 109.172.89.87
+  port: 443
+  uuid: 3eb28e94-7137-4597-9cc1-e54481ca1f52
+  udp: true
+  encryption: none
+  tls: true
+  servername: rumicro593.aidating.am
+  client-fingerprint: qq
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: CURrDURFHGT_tnys-pwRCV6LgwqKv-AlMZXIWOP5EDk
+    short-id: b9a3258c6a4f222a
+- name: 🇷🇺 Россия VLESS-46.243.234.101-052
+  type: vless
+  server: 46.243.234.101
+  port: 445
+  uuid: 37af0181-5598-4aad-a040-d926bcb65757
+  udp: true
+  encryption: none
+  tls: true
+  servername: passport.yandex.ru
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
+  reality-opts:
+    public-key: VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA
+- name: 🇷🇺 Россия VLESS-45.132.179.81-053
+  type: vless
+  server: 45.132.179.81
+  port: 443
+  uuid: 04bceda2-98aa-4de4-bdf5-868773e552bb
+  udp: true
+  encryption: none
+  tls: true
+  servername: ru-out.eclipsecore.is
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: p7hAMp-JGcXnIBeblvzthsNHE-sA0ezvShDxASW5oQw
+    short-id: c167e57472d8b20e
+- name: 🇷🇺 Россия VLESS-178.217.98.199-054
+  type: vless
+  server: 178.217.98.199
+  port: 443
+  uuid: 3eb28e94-7137-4597-9cc1-e54481ca1f52
+  udp: true
+  encryption: none
+  tls: true
+  servername: rumicro274.grizpliz.am
+  client-fingerprint: qq
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: EAJ_9Pa3AIlSFxfaCvFwtbe0UsjjrhKdMg7azaheHB8
+    short-id: bc31f86c727dbe19
+- name: 🇷🇺 Россия VLESS-186.246.50.111-055
+  type: vless
+  server: 186.246.50.111
+  port: 25567
+  uuid: df0336cb-5ded-4c62-90df-d5432b5e291b
+  udp: true
+  encryption: none
+  tls: true
+  servername: kookas.fi
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA
+    short-id: 43dcff53849b81e6
+- name: 🇳🇱 Нидерланды VLESS-144.31.172.201-056
+  type: vless
+  server: 144.31.172.201
+  port: 11443
+  uuid: 09939d60-7f6e-4582-90f0-1016a55ce908
+  udp: true
+  encryption: none
+  tls: true
+  servername: ''
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 945vNebBQgPKkgABK0nHHRh35q3gVrmaUbShAVBRSWg
+    short-id: 21bb339df984afbd
+- name: 🇳🇱 Нидерланды VLESS-144.31.172.202-057
+  type: vless
+  server: 144.31.172.202
+  port: 11443
+  uuid: 09939d60-7f6e-4582-90f0-1016a55ce908
+  udp: true
+  encryption: none
+  tls: true
+  servername: ''
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 945vNebBQgPKkgABK0nHHRh35q3gVrmaUbShAVBRSWg
+    short-id: 21bb339df984afbd
+- name: 🇷🇺 Россия VLESS-192.144.58.59-058
+  type: vless
+  server: 192.144.58.59
+  port: 443
+  uuid: 3eb28e94-7137-4597-9cc1-e54481ca1f52
+  udp: true
+  encryption: none
+  tls: true
+  servername: rumicro703.alexdjane.am
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: wYQ2VmRK-LO91erp9JHwnRi9I7uWx8PSVbr4n71CVRA
+    short-id: 6ece07dcb0e6aa45
+- name: 🇺🇸 США VLESS-179.253.95.76-059
+  type: vless
+  server: 179.253.95.76
+  port: 8443
+  uuid: 1884de21-3a80-42cb-b723-00c445e7f3ca
+  udp: true
+  encryption: none
+  tls: true
+  servername: wetdreams.io
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: Z4VYalGPjPEkGCGZw6t0DU22wkZkiIKHV1IKspSVpgg
+    short-id: 742ecbdec3b2ee43
+- name: 🇯🇵 Япония SS-8.209.198.176-060
+  type: ss
+  server: 8.209.198.176
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇷🇺 Россия VLESS-178.20.208.2-061
+  type: vless
+  server: 178.20.208.2
+  port: 443
+  uuid: 3eb28e94-7137-4597-9cc1-e54481ca1f52
+  udp: true
+  encryption: none
+  tls: true
+  servername: ruae532.gangplatform.com
+  client-fingerprint: qq
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: vPA1GvIP0iHW7MXNwvo6w8XnYHWUoSV1D8qCHZjRD10
+    short-id: 147a708c8c5cda2c
+- name: 🇷🇺 Россия VLESS-178.250.242.159-062
+  type: vless
+  server: 178.250.242.159
+  port: 443
+  uuid: f128943c-7f1f-464e-9e42-94c88ccbb8f7
+  udp: true
+  encryption: none
+  tls: true
+  servername: play.bot-incy.com
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /assets/i/713bd32635f14ab8415d/
+    headers:
+      Host: play.bot-incy.com
+- name: 🇷🇺 Россия VLESS-168.113.253.176-063
+  type: vless
+  server: 168.113.253.176
+  port: 443
+  uuid: 3eb28e94-7137-4597-9cc1-e54481ca1f52
+  udp: true
+  encryption: none
+  tls: true
+  servername: sbmicro235.grizpliz.am
+  client-fingerprint: qq
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: js2B5H6I_AQm_O8ncoLr0D7Pw8adq_EghfxPoI4_VQw
+    short-id: 3a12b45ef96a3333
+- name: 🇬🇧 Великобритания VLESS-94.247.142.1-064
+  type: vless
+  server: 94.247.142.1
+  port: 443
+  uuid: 528dbfe8-d8bc-4fc6-b043-7f8997cffbfe
+  udp: true
+  encryption: none
+  tls: true
+  servername: fhDnGPNMch.0a6eW6e40i.WoRKErS.DeV
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    headers:
+      Host: fhDnGPNMch.0a6eW6e40i.WoRKErS.DeV
+proxy-groups:
+- name: PROXY
+  type: select
+  proxies:
+  - AUTO
+  - DIRECT
+  - 🇷🇺 Россия VLESS-185.86.147.158-001
+  - 🇷🇺 Россия VLESS-95.129.236.171-002
+  - 🇺🇸 США VLESS-5.8.93.203-003
+  - 🇷🇺 Россия VLESS-46.243.232.100-004
+  - 🇷🇺 Россия VLESS-95.129.236.171-005
+  - 🇷🇺 Россия VLESS-188.225.27.89-006
+  - 🇷🇺 Россия VLESS-46.243.234.101-007
+  - 🇷🇺 Россия VLESS-46.243.232.100-008
+  - 🇷🇺 Россия VLESS-185.86.145.79-009
+  - 🇷🇺 Россия VLESS-81.94.148.76-010
+  - 🇷🇺 Россия VLESS-95.129.236.155-011
+  - 🇷🇺 Россия VLESS-95.129.236.54-012
+  - 🇷🇺 Россия VLESS-46.243.234.101-013
+  - 🇷🇺 Россия VLESS-185.86.145.55-014
+  - 🇸🇬 Сингапур VLESS-140.245.120.16-015
+  - 🇷🇺 Россия VLESS-37.139.40.128-016
+  - 🇷🇺 Россия VLESS-37.139.40.128-017
+  - 🇫🇷 Франция VLESS-89.208.113.16-018
+  - 🇷🇺 Россия VLESS-79.174.92.188-019
+  - 🇷🇺 Россия VLESS-37.139.40.128-020
+  - 🇷🇺 Россия VLESS-37.139.40.128-021
+  - 🇷🇺 Россия VLESS-78.159.245.208-022
+  - 🇫🇷 Франция VLESS-109.120.179.99-023
+  - 🇷🇺 Россия VLESS-37.139.40.128-024
+  - 🇷🇺 Россия VLESS-37.139.40.128-025
+  - 🇷🇺 Россия VLESS-37.139.40.128-026
+  - 🇷🇺 Россия VLESS-37.139.40.128-027
+  - 🇷🇺 Россия VLESS-212.109.218.189-028
+  - 🇷🇺 Россия VLESS-138.16.179.59-029
+  - 🇷🇺 Россия VLESS-91.215.43.248-030
+  - 🇷🇺 Россия VLESS-91.215.43.248-031
+  - 🇷🇺 Россия VLESS-91.215.43.248-032
+  - 🇷🇺 Россия VLESS-91.215.43.248-033
+  - 🇷🇺 Россия VLESS-91.215.43.248-034
+  - 🇷🇺 Россия VLESS-91.215.43.248-035
+  - 🇷🇺 Россия VLESS-109.248.239.208-036
+  - 🇺🇸 США SS-92.113.194.9-037
+  - 🇮🇪 Ирландия SS-63.34.20.109-038
+  - 🇷🇺 Россия VLESS-95.129.236.155-039
+  - 🇺🇸 США SS-38.99.82.34-040
+  - 🇺🇸 США SS-108.181.88.2-041
+  - 🇺🇸 США SS-142.214.215.218-042
+  - 🇨🇦 Канада SS-134.195.198.163-043
+  - 🇺🇸 США SS-67.220.73.247-044
+  - 🇺🇸 США SS-108.181.133.138-045
+  - 🇷🇺 Россия VLESS-157.22.192.233-046
+  - 🇷🇺 Россия VLESS-91.184.245.41-047
+  - 🇷🇺 Россия VLESS-87.242.95.122-048
+  - 🇯🇵 Япония SS-47.74.9.21-049
+  - 🇺🇸 США VLESS-179.253.95.204-050
+  - 🇷🇺 Россия VLESS-109.172.89.87-051
+  - 🇷🇺 Россия VLESS-46.243.234.101-052
+  - 🇷🇺 Россия VLESS-45.132.179.81-053
+  - 🇷🇺 Россия VLESS-178.217.98.199-054
+  - 🇷🇺 Россия VLESS-186.246.50.111-055
+  - 🇳🇱 Нидерланды VLESS-144.31.172.201-056
+  - 🇳🇱 Нидерланды VLESS-144.31.172.202-057
+  - 🇷🇺 Россия VLESS-192.144.58.59-058
+  - 🇺🇸 США VLESS-179.253.95.76-059
+  - 🇯🇵 Япония SS-8.209.198.176-060
+  - 🇷🇺 Россия VLESS-178.20.208.2-061
+  - 🇷🇺 Россия VLESS-178.250.242.159-062
+  - 🇷🇺 Россия VLESS-168.113.253.176-063
+  - 🇬🇧 Великобритания VLESS-94.247.142.1-064
+- name: AUTO
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - 🇷🇺 Россия VLESS-185.86.147.158-001
+  - 🇷🇺 Россия VLESS-95.129.236.171-002
+  - 🇺🇸 США VLESS-5.8.93.203-003
+  - 🇷🇺 Россия VLESS-46.243.232.100-004
+  - 🇷🇺 Россия VLESS-95.129.236.171-005
+  - 🇷🇺 Россия VLESS-188.225.27.89-006
+  - 🇷🇺 Россия VLESS-46.243.234.101-007
+  - 🇷🇺 Россия VLESS-46.243.232.100-008
+  - 🇷🇺 Россия VLESS-185.86.145.79-009
+  - 🇷🇺 Россия VLESS-81.94.148.76-010
+  - 🇷🇺 Россия VLESS-95.129.236.155-011
+  - 🇷🇺 Россия VLESS-95.129.236.54-012
+  - 🇷🇺 Россия VLESS-46.243.234.101-013
+  - 🇷🇺 Россия VLESS-185.86.145.55-014
+  - 🇸🇬 Сингапур VLESS-140.245.120.16-015
+  - 🇷🇺 Россия VLESS-37.139.40.128-016
+  - 🇷🇺 Россия VLESS-37.139.40.128-017
+  - 🇫🇷 Франция VLESS-89.208.113.16-018
+  - 🇷🇺 Россия VLESS-79.174.92.188-019
+  - 🇷🇺 Россия VLESS-37.139.40.128-020
+  - 🇷🇺 Россия VLESS-37.139.40.128-021
+  - 🇷🇺 Россия VLESS-78.159.245.208-022
+  - 🇫🇷 Франция VLESS-109.120.179.99-023
+  - 🇷🇺 Россия VLESS-37.139.40.128-024
+  - 🇷🇺 Россия VLESS-37.139.40.128-025
+  - 🇷🇺 Россия VLESS-37.139.40.128-026
+  - 🇷🇺 Россия VLESS-37.139.40.128-027
+  - 🇷🇺 Россия VLESS-212.109.218.189-028
+  - 🇷🇺 Россия VLESS-138.16.179.59-029
+  - 🇷🇺 Россия VLESS-91.215.43.248-030
+  - 🇷🇺 Россия VLESS-91.215.43.248-031
+  - 🇷🇺 Россия VLESS-91.215.43.248-032
+  - 🇷🇺 Россия VLESS-91.215.43.248-033
+  - 🇷🇺 Россия VLESS-91.215.43.248-034
+  - 🇷🇺 Россия VLESS-91.215.43.248-035
+  - 🇷🇺 Россия VLESS-109.248.239.208-036
+  - 🇺🇸 США SS-92.113.194.9-037
+  - 🇮🇪 Ирландия SS-63.34.20.109-038
+  - 🇷🇺 Россия VLESS-95.129.236.155-039
+  - 🇺🇸 США SS-38.99.82.34-040
+  - 🇺🇸 США SS-108.181.88.2-041
+  - 🇺🇸 США SS-142.214.215.218-042
+  - 🇨🇦 Канада SS-134.195.198.163-043
+  - 🇺🇸 США SS-67.220.73.247-044
+  - 🇺🇸 США SS-108.181.133.138-045
+  - 🇷🇺 Россия VLESS-157.22.192.233-046
+  - 🇷🇺 Россия VLESS-91.184.245.41-047
+  - 🇷🇺 Россия VLESS-87.242.95.122-048
+  - 🇯🇵 Япония SS-47.74.9.21-049
+  - 🇺🇸 США VLESS-179.253.95.204-050
+  - 🇷🇺 Россия VLESS-109.172.89.87-051
+  - 🇷🇺 Россия VLESS-46.243.234.101-052
+  - 🇷🇺 Россия VLESS-45.132.179.81-053
+  - 🇷🇺 Россия VLESS-178.217.98.199-054
+  - 🇷🇺 Россия VLESS-186.246.50.111-055
+  - 🇳🇱 Нидерланды VLESS-144.31.172.201-056
+  - 🇳🇱 Нидерланды VLESS-144.31.172.202-057
+  - 🇷🇺 Россия VLESS-192.144.58.59-058
+  - 🇺🇸 США VLESS-179.253.95.76-059
+  - 🇯🇵 Япония SS-8.209.198.176-060
+  - 🇷🇺 Россия VLESS-178.20.208.2-061
+  - 🇷🇺 Россия VLESS-178.250.242.159-062
+  - 🇷🇺 Россия VLESS-168.113.253.176-063
+  - 🇬🇧 Великобритания VLESS-94.247.142.1-064
+rule-providers:
+  ru-rules:
+    type: http
+    behavior: domain
+    format: text
+    url: https://raw.githubusercontent.com/1andrevich/Re-filter-lists/refs/heads/main/domains_all.lst
+    path: ./blocked_full.txt
+    interval: 86400
+rules:
+- RULE-SET,ru-rules,PROXY
+- GEOIP,RU,DIRECT
+- DOMAIN-SUFFIX,ru,DIRECT
+- DOMAIN-SUFFIX,su,DIRECT
+- DOMAIN-SUFFIX,рф,DIRECT
+- MATCH,DIRECT
