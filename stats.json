@@ -1,28 +1,28 @@
 {
-  "last_global_update": "00:09 | 17.12.2026",
+  "last_global_update": "02:06 | 17.12.2026",
   "files": {
     "mtproto": {
       "white_count": 0,
-      "black_count": 806,
-      "updated": "00:09 | 17.12.2026"
+      "black_count": 803,
+      "updated": "02:06 | 17.12.2026"
     }
   },
   "configs": {
     "black": {
-      "count": 569,
-      "updated": "00:09 | 17.12.2026"
+      "count": 1006,
+      "updated": "02:06 | 17.12.2026"
     },
     "black_lte": {
-      "count": 569,
-      "updated": "00:09 | 17.12.2026"
+      "count": 1006,
+      "updated": "02:06 | 17.12.2026"
     },
     "white_full": {
-      "count": 136,
-      "updated": "00:09 | 17.12.2026"
+      "count": 155,
+      "updated": "02:06 | 17.12.2026"
     },
     "white_lite": {
-      "count": 136,
-      "updated": "00:09 | 17.12.2026"
+      "count": 155,
+      "updated": "02:06 | 17.12.2026"
     }
   }
 }
