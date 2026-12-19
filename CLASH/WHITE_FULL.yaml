@@ -27,33 +27,36 @@ proxies:
   udp: true
   sni: nl.chick-chirik.com
   skip-cert-verify: true
-- name: 🇷🇺 Россия VLESS-cdn.cyberlabgames.ru-003
+- name: 🇷🇺 Россия VLESS-45.9.24.170-003
   type: vless
-  server: cdn.cyberlabgames.ru
+  server: 45.9.24.170
   port: 443
-  uuid: e3ad6bd8-e3c6-11f1-94ba-6a07915ff4be
+  uuid: c0b4e3ab-ab4b-4736-898e-b04fa5e532f8
   udp: true
   encryption: none
   tls: true
-  servername: cdn.cyberlabgames.ru
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: OXGyPSVw3dd6qspyGo-9Fc_hEjylc9vHVHk1I1TlPwU
-- name: 🇷🇺 Россия VLESS-cdnd.cyberlabgames.ru-004
+  servername: 45.9.24.170
+  client-fingerprint: edge
+  network: ws
+  ws-opts:
+    path: /useraction/metrics/7d59a48ab1bc/
+    headers:
+      Host: 45.9.24.170
+- name: 🇷🇺 Россия VLESS-31.177.111.156-004
   type: vless
-  server: cdnd.cyberlabgames.ru
+  server: 31.177.111.156
   port: 443
-  uuid: e3ad6bd8-e3c6-11f1-94ba-6a07915ff4be
+  uuid: c0b4e3ab-ab4b-4736-898e-b04fa5e532f8
   udp: true
   encryption: none
   tls: true
-  servername: cdnd.cyberlabgames.ru
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: KLzMAwtvCSgC-4GcEDQ56HPcUeskcVEWdyZLwxULnyU
-    short-id: e34fbbe0114a2ae9
+  servername: 31.177.111.156
+  client-fingerprint: android
+  network: ws
+  ws-opts:
+    path: /static/events/91b3d224a202/
+    headers:
+      Host: 31.177.111.156
 - name: 🇷🇺 Россия VLESS-31.177.111.156-005
   type: vless
   server: 31.177.111.156
@@ -69,112 +72,7 @@ proxies:
     path: /static/events/91b3d224a202/
     headers:
       Host: 31.177.111.156
-- name: 🇷🇺 Россия VLESS-45.9.24.170-006
-  type: vless
-  server: 45.9.24.170
-  port: 443
-  uuid: c0b4e3ab-ab4b-4736-898e-b04fa5e532f8
-  udp: true
-  encryption: none
-  tls: true
-  servername: 45.9.24.170
-  client-fingerprint: safari
-  network: ws
-  ws-opts:
-    path: /useraction/metrics/7d59a48ab1bc/
-    headers:
-      Host: 45.9.24.170
-- name: 🇷🇺 Россия VLESS-31.177.111.156-007
-  type: vless
-  server: 31.177.111.156
-  port: 443
-  uuid: c0b4e3ab-ab4b-4736-898e-b04fa5e532f8
-  udp: true
-  encryption: none
-  tls: true
-  servername: 31.177.111.156
-  client-fingerprint: qq
-  network: ws
-  ws-opts:
-    path: /static/events/91b3d224a202/
-    headers:
-      Host: 31.177.111.156
-- name: 🇷🇺 Россия VLESS-45.9.24.170-008
-  type: vless
-  server: 45.9.24.170
-  port: 443
-  uuid: c0b4e3ab-ab4b-4736-898e-b04fa5e532f8
-  udp: true
-  encryption: none
-  tls: true
-  servername: 45.9.24.170
-  client-fingerprint: qq
-  network: ws
-  ws-opts:
-    path: /useraction/metrics/7d59a48ab1bc/
-    headers:
-      Host: 45.9.24.170
-- name: 🇷🇺 Россия VLESS-31.177.111.156-009
-  type: vless
-  server: 31.177.111.156
-  port: 443
-  uuid: c0b4e3ab-ab4b-4736-898e-b04fa5e532f8
-  udp: true
-  encryption: none
-  tls: true
-  servername: 31.177.111.156
-  client-fingerprint: android
-  network: ws
-  ws-opts:
-    path: /static/events/91b3d224a202/
-    headers:
-      Host: 31.177.111.156
-- name: 🇷🇺 Россия VLESS-31.177.111.156-010
-  type: vless
-  server: 31.177.111.156
-  port: 443
-  uuid: c0b4e3ab-ab4b-4736-898e-b04fa5e532f8
-  udp: true
-  encryption: none
-  tls: true
-  servername: 31.177.111.156
-  client-fingerprint: safari
-  network: ws
-  ws-opts:
-    path: /static/events/91b3d224a202/
-    headers:
-      Host: 31.177.111.156
-- name: 🇷🇺 Россия VLESS-45.9.24.170-011
-  type: vless
-  server: 45.9.24.170
-  port: 443
-  uuid: c0b4e3ab-ab4b-4736-898e-b04fa5e532f8
-  udp: true
-  encryption: none
-  tls: true
-  servername: 45.9.24.170
-  client-fingerprint: edge
-  network: ws
-  ws-opts:
-    path: /useraction/metrics/7d59a48ab1bc/
-    headers:
-      Host: 45.9.24.170
-- name: 🇷🇺 Россия VLESS-45.9.24.170-012
-  type: vless
-  server: 45.9.24.170
-  port: 443
-  uuid: c0b4e3ab-ab4b-4736-898e-b04fa5e532f8
-  udp: true
-  encryption: none
-  tls: true
-  servername: 45.9.24.170
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /useraction/metrics/7d59a48ab1bc/
-    headers:
-      Host: 45.9.24.170
-- name: 🇷🇺 Россия VLESS-178.176.128.203-013
+- name: 🇷🇺 Россия VLESS-178.176.128.203-006
   type: vless
   server: 178.176.128.203
   port: 443
@@ -185,7 +83,22 @@ proxies:
   servername: chapterroom.distantmoonlight.site
   client-fingerprint: firefox
   network: xhttp
-- name: 🇷🇺 Россия VLESS-45.9.24.170-014
+- name: 🇷🇺 Россия VLESS-45.9.24.170-007
+  type: vless
+  server: 45.9.24.170
+  port: 443
+  uuid: c0b4e3ab-ab4b-4736-898e-b04fa5e532f8
+  udp: true
+  encryption: none
+  tls: true
+  servername: 45.9.24.170
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /useraction/metrics/7d59a48ab1bc/
+    headers:
+      Host: 45.9.24.170
+- name: 🇷🇺 Россия VLESS-45.9.24.170-008
   type: vless
   server: 45.9.24.170
   port: 443
@@ -200,48 +113,67 @@ proxies:
     path: /useraction/metrics/7d59a48ab1bc/
     headers:
       Host: 45.9.24.170
-- name: 🇸🇪 Швеция VLESS-se.monkora.org-015
+- name: 🇷🇺 Россия VLESS-45.9.24.170-009
   type: vless
-  server: se.monkora.org
+  server: 45.9.24.170
   port: 443
-  uuid: 454431fc-71e2-42b1-b375-5b55dd06666a
+  uuid: c0b4e3ab-ab4b-4736-898e-b04fa5e532f8
   udp: true
   encryption: none
   tls: true
-  servername: example.org
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: aUdvs6o4PHN6jmdkIKBA2rHsN_7l8W2SaDfNgzn-BwU
-- name: 🇩🇪 Германия VLESS-de.monkora.org-016
-  type: vless
-  server: de.monkora.org
-  port: 443
-  uuid: 454431fc-71e2-42b1-b375-5b55dd06666a
-  udp: true
-  encryption: none
-  tls: true
-  servername: example.org
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: aUdvs6o4PHN6jmdkIKBA2rHsN_7l8W2SaDfNgzn-BwU
-- name: 🇮🇸 Исландия VLESS-185.146.234.242-017
-  type: vless
-  server: 185.146.234.242
-  port: 443
-  uuid: b1c31d36-c6b5-414b-88d2-9e24e7bfcca3
-  udp: true
-  encryption: none
-  tls: true
-  servername: www.nihaoyun.top
-  client-fingerprint: chrome
+  servername: 45.9.24.170
+  client-fingerprint: safari
   network: ws
   ws-opts:
-    path: /
+    path: /useraction/metrics/7d59a48ab1bc/
     headers:
-      Host: www.nihaoyun.top
-- name: 🇫🇷 Франция VLESS-89.208.113.16-018
+      Host: 45.9.24.170
+- name: 🇷🇺 Россия VLESS-45.9.24.170-010
+  type: vless
+  server: 45.9.24.170
+  port: 443
+  uuid: c0b4e3ab-ab4b-4736-898e-b04fa5e532f8
+  udp: true
+  encryption: none
+  tls: true
+  servername: 45.9.24.170
+  client-fingerprint: qq
+  network: ws
+  ws-opts:
+    path: /useraction/metrics/7d59a48ab1bc/
+    headers:
+      Host: 45.9.24.170
+- name: 🇷🇺 Россия VLESS-31.177.111.156-011
+  type: vless
+  server: 31.177.111.156
+  port: 443
+  uuid: c0b4e3ab-ab4b-4736-898e-b04fa5e532f8
+  udp: true
+  encryption: none
+  tls: true
+  servername: 31.177.111.156
+  client-fingerprint: safari
+  network: ws
+  ws-opts:
+    path: /static/events/91b3d224a202/
+    headers:
+      Host: 31.177.111.156
+- name: 🇷🇺 Россия VLESS-31.177.111.156-012
+  type: vless
+  server: 31.177.111.156
+  port: 443
+  uuid: c0b4e3ab-ab4b-4736-898e-b04fa5e532f8
+  udp: true
+  encryption: none
+  tls: true
+  servername: 31.177.111.156
+  client-fingerprint: qq
+  network: ws
+  ws-opts:
+    path: /static/events/91b3d224a202/
+    headers:
+      Host: 31.177.111.156
+- name: 🇫🇷 Франция VLESS-89.208.113.16-013
   type: vless
   server: 89.208.113.16
   port: 443
@@ -251,77 +183,65 @@ proxies:
   tls: false
   servername: ''
   client-fingerprint: chrome
-- name: 🇷🇺 Россия VLESS-176.109.108.159-019
+- name: 🇷🇺 Россия VLESS-91.215.43.248-014
   type: vless
-  server: 176.109.108.159
+  server: 91.215.43.248
   port: 443
-  uuid: bc91db10-1fa1-4af2-8210-19f289214eb1
+  uuid: a5893c8b-28a2-4947-9a1c-708db25506c3
   udp: true
   encryption: none
   tls: true
-  servername: by2.nfnpx.online
-  client-fingerprint: edge
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 1oH_VauTGwZz_0J3ccHdhaQGpLkud-V4daxC0KASLD8
-    short-id: 105c8ced5e3ffd65
-- name: 🇷🇺 Россия VLESS-130.193.35.57-020
+  servername: my.kempekl.online
+  client-fingerprint: safari
+  network: ws
+  ws-opts:
+    path: /gateway/v1/ws/a64eb463966ba9c4bfd628f1de0362ae
+    headers:
+      Host: my.kempekl.online
+- name: 🇷🇺 Россия VLESS-91.215.43.248-015
   type: vless
-  server: 130.193.35.57
-  port: 9098
-  uuid: 4ef4b9ea-b8d4-58d5-9a75-c1a2e736e859
+  server: 91.215.43.248
+  port: 443
+  uuid: a5893c8b-28a2-4947-9a1c-708db25506c3
   udp: true
   encryption: none
   tls: true
-  servername: promelec.ru
+  servername: my.kempekl.online
   client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: uWoKxXeFb0l5-mZnpGpoW9lCY4KmOeayGklp2WUNgxA
-    short-id: 34a4c32f
-- name: 🇷🇺 Россия VLESS-176.109.108.159-021
+  network: ws
+  ws-opts:
+    path: /gateway/v1/ws/a64eb463966ba9c4bfd628f1de0362ae
+    headers:
+      Host: my.kempekl.online
+- name: 🇷🇺 Россия VLESS-91.215.43.248-016
   type: vless
-  server: 176.109.108.159
+  server: 91.215.43.248
   port: 443
-  uuid: bc91db10-1fa1-4af2-8210-19f289214eb1
+  uuid: a5893c8b-28a2-4947-9a1c-708db25506c3
   udp: true
   encryption: none
   tls: true
-  servername: by2.nfnpx.online
-  client-fingerprint: qq
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 1oH_VauTGwZz_0J3ccHdhaQGpLkud-V4daxC0KASLD8
-    short-id: 105c8ced5e3ffd65
-- name: 🇷🇺 Россия VLESS-176.109.108.159-022
-  type: vless
-  server: 176.109.108.159
-  port: 443
-  uuid: bc91db10-1fa1-4af2-8210-19f289214eb1
-  udp: true
-  encryption: none
-  tls: true
-  servername: by2.nfnpx.online
-  client-fingerprint: android
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 1oH_VauTGwZz_0J3ccHdhaQGpLkud-V4daxC0KASLD8
-    short-id: 105c8ced5e3ffd65
-- name: 🇷🇺 Россия VLESS-176.109.108.159-023
-  type: vless
-  server: 176.109.108.159
-  port: 443
-  uuid: bc91db10-1fa1-4af2-8210-19f289214eb1
-  udp: true
-  encryption: none
-  tls: true
-  servername: by2.nfnpx.online
+  servername: my.kempekl.online
   client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 1oH_VauTGwZz_0J3ccHdhaQGpLkud-V4daxC0KASLD8
-    short-id: 105c8ced5e3ffd65
-- name: 🇷🇺 Россия VLESS-91.215.43.248-024
+  network: ws
+  ws-opts:
+    path: /gateway/v1/ws/a64eb463966ba9c4bfd628f1de0362ae
+- name: 🇷🇺 Россия VLESS-91.215.43.248-017
+  type: vless
+  server: 91.215.43.248
+  port: 443
+  uuid: a5893c8b-28a2-4947-9a1c-708db25506c3
+  udp: true
+  encryption: none
+  tls: true
+  servername: my.kempekl.online
+  client-fingerprint: qq
+  network: ws
+  ws-opts:
+    path: /gateway/v1/ws/a64eb463966ba9c4bfd628f1de0362ae
+    headers:
+      Host: my.kempekl.online
+- name: 🇷🇺 Россия VLESS-91.215.43.248-018
   type: vless
   server: 91.215.43.248
   port: 443
@@ -336,35 +256,7 @@ proxies:
     path: /gateway/v1/ws/a64eb463966ba9c4bfd628f1de0362ae
     headers:
       Host: my.kempekl.online
-- name: 🇷🇺 Россия VLESS-91.215.43.248-025
-  type: vless
-  server: 91.215.43.248
-  port: 443
-  uuid: a5893c8b-28a2-4947-9a1c-708db25506c3
-  udp: true
-  encryption: none
-  tls: true
-  servername: my.kempekl.online
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /gateway/v1/ws/a64eb463966ba9c4bfd628f1de0362ae
-    headers:
-      Host: my.kempekl.online
-- name: 🇷🇺 Россия VLESS-91.215.43.248-026
-  type: vless
-  server: 91.215.43.248
-  port: 443
-  uuid: a5893c8b-28a2-4947-9a1c-708db25506c3
-  udp: true
-  encryption: none
-  tls: true
-  servername: my.kempekl.online
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /gateway/v1/ws/a64eb463966ba9c4bfd628f1de0362ae
-- name: 🇷🇺 Россия VLESS-91.215.43.248-027
+- name: 🇷🇺 Россия VLESS-91.215.43.248-019
   type: vless
   server: 91.215.43.248
   port: 443
@@ -379,37 +271,7 @@ proxies:
     path: /gateway/v1/ws/a64eb463966ba9c4bfd628f1de0362ae
     headers:
       Host: my.kempekl.online
-- name: 🇷🇺 Россия VLESS-91.215.43.248-028
-  type: vless
-  server: 91.215.43.248
-  port: 443
-  uuid: a5893c8b-28a2-4947-9a1c-708db25506c3
-  udp: true
-  encryption: none
-  tls: true
-  servername: my.kempekl.online
-  client-fingerprint: safari
-  network: ws
-  ws-opts:
-    path: /gateway/v1/ws/a64eb463966ba9c4bfd628f1de0362ae
-    headers:
-      Host: my.kempekl.online
-- name: 🇷🇺 Россия VLESS-91.215.43.248-029
-  type: vless
-  server: 91.215.43.248
-  port: 443
-  uuid: a5893c8b-28a2-4947-9a1c-708db25506c3
-  udp: true
-  encryption: none
-  tls: true
-  servername: my.kempekl.online
-  client-fingerprint: qq
-  network: ws
-  ws-opts:
-    path: /gateway/v1/ws/a64eb463966ba9c4bfd628f1de0362ae
-    headers:
-      Host: my.kempekl.online
-- name: 🇷🇺 Россия VLESS-91.215.43.248-030
+- name: 🇷🇺 Россия VLESS-91.215.43.248-020
   type: vless
   server: 91.215.43.248
   port: 443
@@ -424,17 +286,7 @@ proxies:
     path: /gateway/v1/ws/a64eb463966ba9c4bfd628f1de0362ae
     headers:
       Host: my.kempekl.online
-- name: 🇷🇺 Россия VLESS-rkn.gov.ru-031
-  type: vless
-  server: rkn.gov.ru
-  port: 80
-  uuid: 2b8677a1-0a5c-48b3-b352-794f913d6842
-  udp: true
-  encryption: none
-  tls: false
-  servername: ''
-  client-fingerprint: chrome
-- name: 🇷🇺 Россия VLESS-rkn.gov.ru-032
+- name: 🇷🇺 Россия VLESS-rkn.gov.ru-021
   type: vless
   server: rkn.gov.ru
   port: 80
@@ -444,27 +296,7 @@ proxies:
   tls: false
   servername: ''
   client-fingerprint: chrome
-- name: 🇷🇺 Россия VLESS-rkn.gov.ru-033
-  type: vless
-  server: rkn.gov.ru
-  port: 80
-  uuid: fbe83c06-2a72-4e66-9c1d-9cf6d1910cca
-  udp: true
-  encryption: none
-  tls: false
-  servername: ''
-  client-fingerprint: chrome
-- name: 🇷🇺 Россия VLESS-rkn.gov.ru-034
-  type: vless
-  server: rkn.gov.ru
-  port: 80
-  uuid: 1aaa5a36-89e0-4e1b-9c9c-2026067a7905
-  udp: true
-  encryption: none
-  tls: false
-  servername: ''
-  client-fingerprint: chrome
-- name: 🇷🇺 Россия VLESS-rkn.gov.ru-035
+- name: 🇷🇺 Россия VLESS-rkn.gov.ru-022
   type: vless
   server: rkn.gov.ru
   port: 80
@@ -474,37 +306,7 @@ proxies:
   tls: false
   servername: ''
   client-fingerprint: chrome
-- name: 🇷🇺 Россия VLESS-rkn.gov.ru-036
-  type: vless
-  server: rkn.gov.ru
-  port: 80
-  uuid: 797ebb14-36d5-4549-80c5-7f4504f83b82
-  udp: true
-  encryption: none
-  tls: false
-  servername: ''
-  client-fingerprint: chrome
-- name: 🇷🇺 Россия VLESS-rkn.gov.ru-037
-  type: vless
-  server: rkn.gov.ru
-  port: 80
-  uuid: 51423c78-d777-4c89-8823-a975837bf610
-  udp: true
-  encryption: none
-  tls: false
-  servername: ''
-  client-fingerprint: chrome
-- name: 🇷🇺 Россия VLESS-rkn.gov.ru-038
-  type: vless
-  server: rkn.gov.ru
-  port: 80
-  uuid: eecc5124-8562-4863-9364-64882b14cd5b
-  udp: true
-  encryption: none
-  tls: false
-  servername: ''
-  client-fingerprint: chrome
-- name: 🇷🇺 Россия VLESS-rkn.gov.ru-039
+- name: 🇷🇺 Россия VLESS-rkn.gov.ru-023
   type: vless
   server: rkn.gov.ru
   port: 80
@@ -514,17 +316,17 @@ proxies:
   tls: false
   servername: ''
   client-fingerprint: chrome
-- name: 🇷🇺 Россия VLESS-rkn.gov.ru-040
+- name: 🇷🇺 Россия VLESS-rkn.gov.ru-024
   type: vless
   server: rkn.gov.ru
   port: 80
-  uuid: a0b7674b-5cd5-4968-9caa-4668dcc15476
+  uuid: eecc5124-8562-4863-9364-64882b14cd5b
   udp: true
   encryption: none
   tls: false
   servername: ''
   client-fingerprint: chrome
-- name: 🇷🇺 Россия VLESS-rkn.gov.ru-041
+- name: 🇷🇺 Россия VLESS-rkn.gov.ru-025
   type: vless
   server: rkn.gov.ru
   port: 80
@@ -534,39 +336,28 @@ proxies:
   tls: false
   servername: ''
   client-fingerprint: chrome
-- name: 🇺🇸 США SS-45.86.49.18-042
-  type: ss
-  server: 45.86.49.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇷 IR VLESS-irvn1.pingyab.ir-043
+- name: 🇷🇺 Россия VLESS-rkn.gov.ru-026
   type: vless
-  server: irvn1.pingyab.ir
+  server: rkn.gov.ru
+  port: 80
+  uuid: 797ebb14-36d5-4549-80c5-7f4504f83b82
+  udp: true
+  encryption: none
+  tls: false
+  servername: ''
+  client-fingerprint: chrome
+- name: 🇷🇺 Россия VLESS-rsvnor.oi6nyeiv51.h1cloud.lol-027
+  type: vless
+  server: rsvnor.oi6nyeiv51.h1cloud.lol
   port: 443
-  uuid: b594127e-a544-44dc-8e2e-bd1f370792f6
+  uuid: ac070cea-12f5-418b-8f13-c373835f83f0
   udp: true
   encryption: none
   tls: true
-  servername: irvn1.pingyab.ir
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-- name: 🇺🇸 США SS-185.155.103.209-044
-  type: ss
-  server: 185.155.103.209
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇪 Ирландия SS-63.32.56.237-045
-  type: ss
-  server: 63.32.56.237
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
-  udp: true
-- name: 🇷🇺 Россия VLESS-ip.wit.cluod.avngshop.ir-046
+  servername: rsvnor.oi6nyeiv51.h1cloud.lol
+  client-fingerprint: firefox
+  network: xhttp
+- name: 🇷🇺 Россия VLESS-ip.wit.cluod.avngshop.ir-028
   type: vless
   server: ip.wit.cluod.avngshop.ir
   port: 443
@@ -576,28 +367,14 @@ proxies:
   tls: true
   servername: decdn1.gymyoga.ir
   client-fingerprint: chrome
-- name: 🇺🇸 США SS-193.151.161.9-047
+- name: 🇮🇪 Ирландия SS-63.32.56.237-029
   type: ss
-  server: 193.151.161.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇳🇱 Нидерланды VLESS-5.35.44.167-048
-  type: vless
-  server: 5.35.44.167
+  server: 63.32.56.237
   port: 443
-  uuid: bc91db10-1fa1-4af2-8210-19f289214eb1
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
   udp: true
-  encryption: none
-  tls: true
-  servername: nl6.nfnpx.online
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I
-    short-id: 76fcb5564b425e62
-- name: 🇷🇺 Россия VLESS-ip.wit.cluod.avngshop.ir-049
+- name: 🇷🇺 Россия VLESS-ip.wit.cluod.avngshop.ir-030
   type: vless
   server: ip.wit.cluod.avngshop.ir
   port: 443
@@ -608,453 +385,65 @@ proxies:
   servername: decdn2.gymyoga.ir
   client-fingerprint: chrome
   network: xhttp
-- name: 🇳🇱 Нидерланды VLESS-5.35.44.167-050
-  type: vless
-  server: 5.35.44.167
-  port: 443
-  uuid: bc91db10-1fa1-4af2-8210-19f289214eb1
-  udp: true
-  encryption: none
-  tls: true
-  servername: nl6.nfnpx.online
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I
-    short-id: 76fcb5564b425e62
-- name: 🇺🇸 США SS-176.116.35.18-051
+- name: 🇬🇧 Великобритания SS-82.153.62.117-031
   type: ss
-  server: 176.116.35.18
+  server: 82.153.62.117
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇬🇧 Великобритания SS-176.126.194.36-052
+- name: 🇫🇷 Франция SS-35.180.75.215-032
   type: ss
-  server: 176.126.194.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇨 SC VLESS-cnam.avngshop.ir-053
-  type: vless
-  server: cnam.avngshop.ir
-  port: 443
-  uuid: 0dfd64b9-3592-40dd-a73a-194a5686cdc2
-  udp: true
-  encryption: none
-  tls: true
-  servername: ''
-  client-fingerprint: chrome
-- name: 🇺🇸 США SS-38.99.82.34-054
-  type: ss
-  server: 38.99.82.34
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: TyWIy6paiFUX
-  udp: true
-- name: 🇲🇽 Мексика SS-151.242.20.36-055
-  type: ss
-  server: 151.242.20.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 США SS-45.86.49.9-056
-  type: ss
-  server: 45.86.49.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 США SS-158.173.4.209-057
-  type: ss
-  server: 158.173.4.209
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 США SS-167.88.61.163-058
-  type: ss
-  server: 167.88.61.163
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 США SS-167.88.61.58-059
-  type: ss
-  server: 167.88.61.58
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 США SS-79.110.53.2-060
-  type: ss
-  server: 79.110.53.2
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 США SS-15.204.109.149-061
-  type: ss
-  server: 15.204.109.149
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 США SS-176.116.34.18-062
-  type: ss
-  server: 176.116.34.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 США SS-15.204.106.165-063
-  type: ss
-  server: 15.204.106.165
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 США SS-169.150.221.193-064
-  type: ss
-  server: 169.150.221.193
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 США SS-45.86.50.9-065
-  type: ss
-  server: 45.86.50.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 США SS-108.181.9.202-066
-  type: ss
-  server: 108.181.9.202
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: G5p6ww4o67HB
-  udp: true
-- name: 🇺🇸 США SS-185.122.130.9-067
-  type: ss
-  server: 185.122.130.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 Великобритания SS-176.126.194.45-068
-  type: ss
-  server: 176.126.194.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 США SS-79.110.53.234-069
-  type: ss
-  server: 79.110.53.234
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 США SS-167.88.61.163-070
-  type: ss
-  server: 167.88.61.163
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 США SS-167.88.61.6-071
-  type: ss
-  server: 167.88.61.6
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 США SS-38.114.121.171-072
-  type: ss
-  server: 38.114.121.171
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 Германия SS-217.216.242.9-073
-  type: ss
-  server: 217.216.242.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 США SS-40.27.216.72-074
-  type: ss
-  server: 40.27.216.72
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇪 ОАЭ SS-151.247.88.81-075
-  type: ss
-  server: 151.247.88.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 США SS-176.116.32.18-076
-  type: ss
-  server: 176.116.32.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 США SS-216.152.155.211-077
-  type: ss
-  server: 216.152.155.211
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇦 Украина SS-178.94.237.18-078
-  type: ss
-  server: 178.94.237.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 США SS-40.27.216.9-079
-  type: ss
-  server: 40.27.216.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇪 Ирландия SS-63.35.162.253-080
-  type: ss
-  server: 63.35.162.253
+  server: 35.180.75.215
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
-  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
   udp: true
-- name: 🇸🇪 Швеция SS-45.159.13.9-081
+- name: 🇮🇪 Ирландия SS-3.250.78.235-033
   type: ss
-  server: 45.159.13.9
+  server: 3.250.78.235
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0COL6OP/TQ4tD6c/hmrbec7Q61gODOEq6QnW9mrgSK4=
+  udp: true
+- name: 🇮🇪 Ирландия SS-3.252.202.155-034
+  type: ss
+  server: 3.252.202.155
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: nMfjVfnaPLK2iOTN9+3flDka1ZouMGN4IWK7YNYxAF4=
+  udp: true
+- name: 🇫🇷 Франция SS-35.180.202.232-035
+  type: ss
+  server: 35.180.202.232
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  udp: true
+- name: 🇳🇱 Нидерланды SS-89.222.112.211-036
+  type: ss
+  server: 89.222.112.211
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 США SS-148.72.132.155-082
-  type: ss
-  server: 148.72.132.155
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 США SS-172.111.36.156-083
-  type: ss
-  server: 172.111.36.156
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇱🇺 Люксембург SS-158.173.198.9-084
-  type: ss
-  server: 158.173.198.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇵🇱 Польша SS-178.95.224.9-085
-  type: ss
-  server: 178.95.224.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 США SS-40.27.216.45-086
-  type: ss
-  server: 40.27.216.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 США SS-172.111.36.105-087
-  type: ss
-  server: 172.111.36.105
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 США SS-167.88.62.7-088
-  type: ss
-  server: 167.88.62.7
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇦 Украина SS-188.191.111.19-089
-  type: ss
-  server: 188.191.111.19
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇮 Финляндия SS-107.149.35.18-090
+- name: 🇫🇮 Финляндия SS-107.149.35.18-037
   type: ss
   server: 107.149.35.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 США SS-23.175.145.172-091
+- name: 🇬🇧 Великобритания SS-82.153.233.63-038
   type: ss
-  server: 23.175.145.172
+  server: 82.153.233.63
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 США SS-40.27.216.63-092
+- name: 🇪🇬 Египет SS-87.83.235.9-039
   type: ss
-  server: 40.27.216.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 Германия SS-178.208.179.9-093
-  type: ss
-  server: 178.208.179.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇪 Ирландия SS-3.250.68.83-094
-  type: ss
-  server: 3.250.68.83
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
-  udp: true
-- name: 🇬🇧 Великобритания SS-82.153.233.45-095
-  type: ss
-  server: 82.153.233.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇸 Исландия SS-158.173.199.9-096
-  type: ss
-  server: 158.173.199.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 Великобритания SS-82.153.62.72-097
-  type: ss
-  server: 82.153.62.72
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇪 ОАЭ SS-151.247.78.45-098
-  type: ss
-  server: 151.247.78.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 США SS-173.232.186.18-099
-  type: ss
-  server: 173.232.186.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇪 ОАЭ SS-151.247.88.45-100
-  type: ss
-  server: 151.247.88.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 США SS-169.197.141.57-101
-  type: ss
-  server: 169.197.141.57
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 США SS-172.111.36.163-102
-  type: ss
-  server: 172.111.36.163
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 США SS-172.111.36.162-103
-  type: ss
-  server: 172.111.36.162
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 Великобритания SS-18.171.166.6-104
-  type: ss
-  server: 18.171.166.6
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-  udp: true
-- name: 🇺🇸 США SS-38.114.121.185-105
-  type: ss
-  server: 38.114.121.185
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 Великобритания SS-149.7.16.85-106
-  type: ss
-  server: 149.7.16.85
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 США SS-216.106.176.197-107
-  type: ss
-  server: 216.106.176.197
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 США SS-38.91.100.66-108
-  type: ss
-  server: 38.91.100.66
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 Великобритания SS-82.153.233.81-109
-  type: ss
-  server: 82.153.233.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 США SS-31.56.102.18-110
-  type: ss
-  server: 31.56.102.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇪🇸 Испания SS-80.174.120.18-111
-  type: ss
-  server: 80.174.120.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 США SS-185.155.103.209-112
-  type: ss
-  server: 185.155.103.209
+  server: 87.83.235.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -1067,116 +456,43 @@ proxy-groups:
   - DIRECT
   - 🇷🇺 Россия VLESS-95.129.236.171-001
   - 🇷🇺 Россия HYSTERIA2-ee.chick-chirik.com-002
-  - 🇷🇺 Россия VLESS-cdn.cyberlabgames.ru-003
-  - 🇷🇺 Россия VLESS-cdnd.cyberlabgames.ru-004
+  - 🇷🇺 Россия VLESS-45.9.24.170-003
+  - 🇷🇺 Россия VLESS-31.177.111.156-004
   - 🇷🇺 Россия VLESS-31.177.111.156-005
-  - 🇷🇺 Россия VLESS-45.9.24.170-006
-  - 🇷🇺 Россия VLESS-31.177.111.156-007
+  - 🇷🇺 Россия VLESS-178.176.128.203-006
+  - 🇷🇺 Россия VLESS-45.9.24.170-007
   - 🇷🇺 Россия VLESS-45.9.24.170-008
-  - 🇷🇺 Россия VLESS-31.177.111.156-009
-  - 🇷🇺 Россия VLESS-31.177.111.156-010
-  - 🇷🇺 Россия VLESS-45.9.24.170-011
-  - 🇷🇺 Россия VLESS-45.9.24.170-012
-  - 🇷🇺 Россия VLESS-178.176.128.203-013
-  - 🇷🇺 Россия VLESS-45.9.24.170-014
-  - 🇸🇪 Швеция VLESS-se.monkora.org-015
-  - 🇩🇪 Германия VLESS-de.monkora.org-016
-  - 🇮🇸 Исландия VLESS-185.146.234.242-017
-  - 🇫🇷 Франция VLESS-89.208.113.16-018
-  - 🇷🇺 Россия VLESS-176.109.108.159-019
-  - 🇷🇺 Россия VLESS-130.193.35.57-020
-  - 🇷🇺 Россия VLESS-176.109.108.159-021
-  - 🇷🇺 Россия VLESS-176.109.108.159-022
-  - 🇷🇺 Россия VLESS-176.109.108.159-023
-  - 🇷🇺 Россия VLESS-91.215.43.248-024
-  - 🇷🇺 Россия VLESS-91.215.43.248-025
-  - 🇷🇺 Россия VLESS-91.215.43.248-026
-  - 🇷🇺 Россия VLESS-91.215.43.248-027
-  - 🇷🇺 Россия VLESS-91.215.43.248-028
-  - 🇷🇺 Россия VLESS-91.215.43.248-029
-  - 🇷🇺 Россия VLESS-91.215.43.248-030
-  - 🇷🇺 Россия VLESS-rkn.gov.ru-031
-  - 🇷🇺 Россия VLESS-rkn.gov.ru-032
-  - 🇷🇺 Россия VLESS-rkn.gov.ru-033
-  - 🇷🇺 Россия VLESS-rkn.gov.ru-034
-  - 🇷🇺 Россия VLESS-rkn.gov.ru-035
-  - 🇷🇺 Россия VLESS-rkn.gov.ru-036
-  - 🇷🇺 Россия VLESS-rkn.gov.ru-037
-  - 🇷🇺 Россия VLESS-rkn.gov.ru-038
-  - 🇷🇺 Россия VLESS-rkn.gov.ru-039
-  - 🇷🇺 Россия VLESS-rkn.gov.ru-040
-  - 🇷🇺 Россия VLESS-rkn.gov.ru-041
-  - 🇺🇸 США SS-45.86.49.18-042
-  - 🇮🇷 IR VLESS-irvn1.pingyab.ir-043
-  - 🇺🇸 США SS-185.155.103.209-044
-  - 🇮🇪 Ирландия SS-63.32.56.237-045
-  - 🇷🇺 Россия VLESS-ip.wit.cluod.avngshop.ir-046
-  - 🇺🇸 США SS-193.151.161.9-047
-  - 🇳🇱 Нидерланды VLESS-5.35.44.167-048
-  - 🇷🇺 Россия VLESS-ip.wit.cluod.avngshop.ir-049
-  - 🇳🇱 Нидерланды VLESS-5.35.44.167-050
-  - 🇺🇸 США SS-176.116.35.18-051
-  - 🇬🇧 Великобритания SS-176.126.194.36-052
-  - 🇸🇨 SC VLESS-cnam.avngshop.ir-053
-  - 🇺🇸 США SS-38.99.82.34-054
-  - 🇲🇽 Мексика SS-151.242.20.36-055
-  - 🇺🇸 США SS-45.86.49.9-056
-  - 🇺🇸 США SS-158.173.4.209-057
-  - 🇺🇸 США SS-167.88.61.163-058
-  - 🇺🇸 США SS-167.88.61.58-059
-  - 🇺🇸 США SS-79.110.53.2-060
-  - 🇺🇸 США SS-15.204.109.149-061
-  - 🇺🇸 США SS-176.116.34.18-062
-  - 🇺🇸 США SS-15.204.106.165-063
-  - 🇺🇸 США SS-169.150.221.193-064
-  - 🇺🇸 США SS-45.86.50.9-065
-  - 🇺🇸 США SS-108.181.9.202-066
-  - 🇺🇸 США SS-185.122.130.9-067
-  - 🇬🇧 Великобритания SS-176.126.194.45-068
-  - 🇺🇸 США SS-79.110.53.234-069
-  - 🇺🇸 США SS-167.88.61.163-070
-  - 🇺🇸 США SS-167.88.61.6-071
-  - 🇺🇸 США SS-38.114.121.171-072
-  - 🇩🇪 Германия SS-217.216.242.9-073
-  - 🇺🇸 США SS-40.27.216.72-074
-  - 🇦🇪 ОАЭ SS-151.247.88.81-075
-  - 🇺🇸 США SS-176.116.32.18-076
-  - 🇺🇸 США SS-216.152.155.211-077
-  - 🇺🇦 Украина SS-178.94.237.18-078
-  - 🇺🇸 США SS-40.27.216.9-079
-  - 🇮🇪 Ирландия SS-63.35.162.253-080
-  - 🇸🇪 Швеция SS-45.159.13.9-081
-  - 🇺🇸 США SS-148.72.132.155-082
-  - 🇺🇸 США SS-172.111.36.156-083
-  - 🇱🇺 Люксембург SS-158.173.198.9-084
-  - 🇵🇱 Польша SS-178.95.224.9-085
-  - 🇺🇸 США SS-40.27.216.45-086
-  - 🇺🇸 США SS-172.111.36.105-087
-  - 🇺🇸 США SS-167.88.62.7-088
-  - 🇺🇦 Украина SS-188.191.111.19-089
-  - 🇫🇮 Финляндия SS-107.149.35.18-090
-  - 🇺🇸 США SS-23.175.145.172-091
-  - 🇺🇸 США SS-40.27.216.63-092
-  - 🇩🇪 Германия SS-178.208.179.9-093
-  - 🇮🇪 Ирландия SS-3.250.68.83-094
-  - 🇬🇧 Великобритания SS-82.153.233.45-095
-  - 🇮🇸 Исландия SS-158.173.199.9-096
-  - 🇬🇧 Великобритания SS-82.153.62.72-097
-  - 🇦🇪 ОАЭ SS-151.247.78.45-098
-  - 🇺🇸 США SS-173.232.186.18-099
-  - 🇦🇪 ОАЭ SS-151.247.88.45-100
-  - 🇺🇸 США SS-169.197.141.57-101
-  - 🇺🇸 США SS-172.111.36.163-102
-  - 🇺🇸 США SS-172.111.36.162-103
-  - 🇬🇧 Великобритания SS-18.171.166.6-104
-  - 🇺🇸 США SS-38.114.121.185-105
-  - 🇬🇧 Великобритания SS-149.7.16.85-106
-  - 🇺🇸 США SS-216.106.176.197-107
-  - 🇺🇸 США SS-38.91.100.66-108
-  - 🇬🇧 Великобритания SS-82.153.233.81-109
-  - 🇺🇸 США SS-31.56.102.18-110
-  - 🇪🇸 Испания SS-80.174.120.18-111
-  - 🇺🇸 США SS-185.155.103.209-112
+  - 🇷🇺 Россия VLESS-45.9.24.170-009
+  - 🇷🇺 Россия VLESS-45.9.24.170-010
+  - 🇷🇺 Россия VLESS-31.177.111.156-011
+  - 🇷🇺 Россия VLESS-31.177.111.156-012
+  - 🇫🇷 Франция VLESS-89.208.113.16-013
+  - 🇷🇺 Россия VLESS-91.215.43.248-014
+  - 🇷🇺 Россия VLESS-91.215.43.248-015
+  - 🇷🇺 Россия VLESS-91.215.43.248-016
+  - 🇷🇺 Россия VLESS-91.215.43.248-017
+  - 🇷🇺 Россия VLESS-91.215.43.248-018
+  - 🇷🇺 Россия VLESS-91.215.43.248-019
+  - 🇷🇺 Россия VLESS-91.215.43.248-020
+  - 🇷🇺 Россия VLESS-rkn.gov.ru-021
+  - 🇷🇺 Россия VLESS-rkn.gov.ru-022
+  - 🇷🇺 Россия VLESS-rkn.gov.ru-023
+  - 🇷🇺 Россия VLESS-rkn.gov.ru-024
+  - 🇷🇺 Россия VLESS-rkn.gov.ru-025
+  - 🇷🇺 Россия VLESS-rkn.gov.ru-026
+  - 🇷🇺 Россия VLESS-rsvnor.oi6nyeiv51.h1cloud.lol-027
+  - 🇷🇺 Россия VLESS-ip.wit.cluod.avngshop.ir-028
+  - 🇮🇪 Ирландия SS-63.32.56.237-029
+  - 🇷🇺 Россия VLESS-ip.wit.cluod.avngshop.ir-030
+  - 🇬🇧 Великобритания SS-82.153.62.117-031
+  - 🇫🇷 Франция SS-35.180.75.215-032
+  - 🇮🇪 Ирландия SS-3.250.78.235-033
+  - 🇮🇪 Ирландия SS-3.252.202.155-034
+  - 🇫🇷 Франция SS-35.180.202.232-035
+  - 🇳🇱 Нидерланды SS-89.222.112.211-036
+  - 🇫🇮 Финляндия SS-107.149.35.18-037
+  - 🇬🇧 Великобритания SS-82.153.233.63-038
+  - 🇪🇬 Египет SS-87.83.235.9-039
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -1185,116 +501,43 @@ proxy-groups:
   proxies:
   - 🇷🇺 Россия VLESS-95.129.236.171-001
   - 🇷🇺 Россия HYSTERIA2-ee.chick-chirik.com-002
-  - 🇷🇺 Россия VLESS-cdn.cyberlabgames.ru-003
-  - 🇷🇺 Россия VLESS-cdnd.cyberlabgames.ru-004
+  - 🇷🇺 Россия VLESS-45.9.24.170-003
+  - 🇷🇺 Россия VLESS-31.177.111.156-004
   - 🇷🇺 Россия VLESS-31.177.111.156-005
-  - 🇷🇺 Россия VLESS-45.9.24.170-006
-  - 🇷🇺 Россия VLESS-31.177.111.156-007
+  - 🇷🇺 Россия VLESS-178.176.128.203-006
+  - 🇷🇺 Россия VLESS-45.9.24.170-007
   - 🇷🇺 Россия VLESS-45.9.24.170-008
-  - 🇷🇺 Россия VLESS-31.177.111.156-009
-  - 🇷🇺 Россия VLESS-31.177.111.156-010
-  - 🇷🇺 Россия VLESS-45.9.24.170-011
-  - 🇷🇺 Россия VLESS-45.9.24.170-012
-  - 🇷🇺 Россия VLESS-178.176.128.203-013
-  - 🇷🇺 Россия VLESS-45.9.24.170-014
-  - 🇸🇪 Швеция VLESS-se.monkora.org-015
-  - 🇩🇪 Германия VLESS-de.monkora.org-016
-  - 🇮🇸 Исландия VLESS-185.146.234.242-017
-  - 🇫🇷 Франция VLESS-89.208.113.16-018
-  - 🇷🇺 Россия VLESS-176.109.108.159-019
-  - 🇷🇺 Россия VLESS-130.193.35.57-020
-  - 🇷🇺 Россия VLESS-176.109.108.159-021
-  - 🇷🇺 Россия VLESS-176.109.108.159-022
-  - 🇷🇺 Россия VLESS-176.109.108.159-023
-  - 🇷🇺 Россия VLESS-91.215.43.248-024
-  - 🇷🇺 Россия VLESS-91.215.43.248-025
-  - 🇷🇺 Россия VLESS-91.215.43.248-026
-  - 🇷🇺 Россия VLESS-91.215.43.248-027
-  - 🇷🇺 Россия VLESS-91.215.43.248-028
-  - 🇷🇺 Россия VLESS-91.215.43.248-029
-  - 🇷🇺 Россия VLESS-91.215.43.248-030
-  - 🇷🇺 Россия VLESS-rkn.gov.ru-031
-  - 🇷🇺 Россия VLESS-rkn.gov.ru-032
-  - 🇷🇺 Россия VLESS-rkn.gov.ru-033
-  - 🇷🇺 Россия VLESS-rkn.gov.ru-034
-  - 🇷🇺 Россия VLESS-rkn.gov.ru-035
-  - 🇷🇺 Россия VLESS-rkn.gov.ru-036
-  - 🇷🇺 Россия VLESS-rkn.gov.ru-037
-  - 🇷🇺 Россия VLESS-rkn.gov.ru-038
-  - 🇷🇺 Россия VLESS-rkn.gov.ru-039
-  - 🇷🇺 Россия VLESS-rkn.gov.ru-040
-  - 🇷🇺 Россия VLESS-rkn.gov.ru-041
-  - 🇺🇸 США SS-45.86.49.18-042
-  - 🇮🇷 IR VLESS-irvn1.pingyab.ir-043
-  - 🇺🇸 США SS-185.155.103.209-044
-  - 🇮🇪 Ирландия SS-63.32.56.237-045
-  - 🇷🇺 Россия VLESS-ip.wit.cluod.avngshop.ir-046
-  - 🇺🇸 США SS-193.151.161.9-047
-  - 🇳🇱 Нидерланды VLESS-5.35.44.167-048
-  - 🇷🇺 Россия VLESS-ip.wit.cluod.avngshop.ir-049
-  - 🇳🇱 Нидерланды VLESS-5.35.44.167-050
-  - 🇺🇸 США SS-176.116.35.18-051
-  - 🇬🇧 Великобритания SS-176.126.194.36-052
-  - 🇸🇨 SC VLESS-cnam.avngshop.ir-053
-  - 🇺🇸 США SS-38.99.82.34-054
-  - 🇲🇽 Мексика SS-151.242.20.36-055
-  - 🇺🇸 США SS-45.86.49.9-056
-  - 🇺🇸 США SS-158.173.4.209-057
-  - 🇺🇸 США SS-167.88.61.163-058
-  - 🇺🇸 США SS-167.88.61.58-059
-  - 🇺🇸 США SS-79.110.53.2-060
-  - 🇺🇸 США SS-15.204.109.149-061
-  - 🇺🇸 США SS-176.116.34.18-062
-  - 🇺🇸 США SS-15.204.106.165-063
-  - 🇺🇸 США SS-169.150.221.193-064
-  - 🇺🇸 США SS-45.86.50.9-065
-  - 🇺🇸 США SS-108.181.9.202-066
-  - 🇺🇸 США SS-185.122.130.9-067
-  - 🇬🇧 Великобритания SS-176.126.194.45-068
-  - 🇺🇸 США SS-79.110.53.234-069
-  - 🇺🇸 США SS-167.88.61.163-070
-  - 🇺🇸 США SS-167.88.61.6-071
-  - 🇺🇸 США SS-38.114.121.171-072
-  - 🇩🇪 Германия SS-217.216.242.9-073
-  - 🇺🇸 США SS-40.27.216.72-074
-  - 🇦🇪 ОАЭ SS-151.247.88.81-075
-  - 🇺🇸 США SS-176.116.32.18-076
-  - 🇺🇸 США SS-216.152.155.211-077
-  - 🇺🇦 Украина SS-178.94.237.18-078
-  - 🇺🇸 США SS-40.27.216.9-079
-  - 🇮🇪 Ирландия SS-63.35.162.253-080
-  - 🇸🇪 Швеция SS-45.159.13.9-081
-  - 🇺🇸 США SS-148.72.132.155-082
-  - 🇺🇸 США SS-172.111.36.156-083
-  - 🇱🇺 Люксембург SS-158.173.198.9-084
-  - 🇵🇱 Польша SS-178.95.224.9-085
-  - 🇺🇸 США SS-40.27.216.45-086
-  - 🇺🇸 США SS-172.111.36.105-087
-  - 🇺🇸 США SS-167.88.62.7-088
-  - 🇺🇦 Украина SS-188.191.111.19-089
-  - 🇫🇮 Финляндия SS-107.149.35.18-090
-  - 🇺🇸 США SS-23.175.145.172-091
-  - 🇺🇸 США SS-40.27.216.63-092
-  - 🇩🇪 Германия SS-178.208.179.9-093
-  - 🇮🇪 Ирландия SS-3.250.68.83-094
-  - 🇬🇧 Великобритания SS-82.153.233.45-095
-  - 🇮🇸 Исландия SS-158.173.199.9-096
-  - 🇬🇧 Великобритания SS-82.153.62.72-097
-  - 🇦🇪 ОАЭ SS-151.247.78.45-098
-  - 🇺🇸 США SS-173.232.186.18-099
-  - 🇦🇪 ОАЭ SS-151.247.88.45-100
-  - 🇺🇸 США SS-169.197.141.57-101
-  - 🇺🇸 США SS-172.111.36.163-102
-  - 🇺🇸 США SS-172.111.36.162-103
-  - 🇬🇧 Великобритания SS-18.171.166.6-104
-  - 🇺🇸 США SS-38.114.121.185-105
-  - 🇬🇧 Великобритания SS-149.7.16.85-106
-  - 🇺🇸 США SS-216.106.176.197-107
-  - 🇺🇸 США SS-38.91.100.66-108
-  - 🇬🇧 Великобритания SS-82.153.233.81-109
-  - 🇺🇸 США SS-31.56.102.18-110
-  - 🇪🇸 Испания SS-80.174.120.18-111
-  - 🇺🇸 США SS-185.155.103.209-112
+  - 🇷🇺 Россия VLESS-45.9.24.170-009
+  - 🇷🇺 Россия VLESS-45.9.24.170-010
+  - 🇷🇺 Россия VLESS-31.177.111.156-011
+  - 🇷🇺 Россия VLESS-31.177.111.156-012
+  - 🇫🇷 Франция VLESS-89.208.113.16-013
+  - 🇷🇺 Россия VLESS-91.215.43.248-014
+  - 🇷🇺 Россия VLESS-91.215.43.248-015
+  - 🇷🇺 Россия VLESS-91.215.43.248-016
+  - 🇷🇺 Россия VLESS-91.215.43.248-017
+  - 🇷🇺 Россия VLESS-91.215.43.248-018
+  - 🇷🇺 Россия VLESS-91.215.43.248-019
+  - 🇷🇺 Россия VLESS-91.215.43.248-020
+  - 🇷🇺 Россия VLESS-rkn.gov.ru-021
+  - 🇷🇺 Россия VLESS-rkn.gov.ru-022
+  - 🇷🇺 Россия VLESS-rkn.gov.ru-023
+  - 🇷🇺 Россия VLESS-rkn.gov.ru-024
+  - 🇷🇺 Россия VLESS-rkn.gov.ru-025
+  - 🇷🇺 Россия VLESS-rkn.gov.ru-026
+  - 🇷🇺 Россия VLESS-rsvnor.oi6nyeiv51.h1cloud.lol-027
+  - 🇷🇺 Россия VLESS-ip.wit.cluod.avngshop.ir-028
+  - 🇮🇪 Ирландия SS-63.32.56.237-029
+  - 🇷🇺 Россия VLESS-ip.wit.cluod.avngshop.ir-030
+  - 🇬🇧 Великобритания SS-82.153.62.117-031
+  - 🇫🇷 Франция SS-35.180.75.215-032
+  - 🇮🇪 Ирландия SS-3.250.78.235-033
+  - 🇮🇪 Ирландия SS-3.252.202.155-034
+  - 🇫🇷 Франция SS-35.180.202.232-035
+  - 🇳🇱 Нидерланды SS-89.222.112.211-036
+  - 🇫🇮 Финляндия SS-107.149.35.18-037
+  - 🇬🇧 Великобритания SS-82.153.233.63-038
+  - 🇪🇬 Египет SS-87.83.235.9-039
 rule-providers:
   ru-rules:
     type: http
