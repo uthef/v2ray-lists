@@ -1,10 +1,25 @@
 # v2ray-lists
-Обновление происходит приблизительно каждые 2 часа
+Бесплатные конфигурации прокси для XRay и Telegram.
 
-## Ссылки (подписки)
+## ⚠️ Примечания
+* 🛜 Перед подключением необходима проверка конфигураций на доступность (тест задержки)
+* 🔄 Обновление репозитория происходит приблизительно каждые 2 часа
+* 🌐 Местоположения определяются на основе IP-адресов серверов с помощью локальной базы данных, следовательно точность не может быть гарантирована. К тому же, встречаются случаи, когда прокси-сервер дополнительно перенаправляет трафик через удалённые узлы (например, через Cloudflare)
+
+## 🧾 Ссылки (подписки)
+Представленные ссылки можно импортировать в различные клиенты, такие как v2rayN и Happ, для автоматического получения списков серверов.
 
 ### BLACK FULL
-https://raw.githubusercontent.com/uthef/v2ray-lists/refs/heads/main/BLACK_FULL.txt
+Обход чёрных списков
+
+🔗 https://raw.githubusercontent.com/uthef/v2ray-lists/refs/heads/main/BLACK_FULL.txt
 
 ### WHITE FULL
-https://raw.githubusercontent.com/uthef/v2ray-lists/refs/heads/main/WHITE_FULL.txt
+Обход белых списков
+
+🔗 https://raw.githubusercontent.com/uthef/v2ray-lists/refs/heads/main/WHITE_FULL.txt
+
+### MTProto
+Прокси для Telegram
+
+🔗 https://raw.githubusercontent.com/uthef/v2ray-lists/refs/heads/main/blacklist.txt
