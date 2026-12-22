@@ -22,4 +22,4 @@
 ### MTProto
 Прокси для Telegram
 
-🔗 https://raw.githubusercontent.com/uthef/v2ray-lists/refs/heads/main/blacklist.txt
+🔗 https://raw.githubusercontent.com/uthef/v2ray-lists/refs/heads/main/tg_blacklist.txt
