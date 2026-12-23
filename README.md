@@ -30,6 +30,9 @@
 🔗 https://raw.githubusercontent.com/uthef/v2ray-lists/refs/heads/main/WHITE_LITE.txt
 
 ### MTProto
+> [!WARNING]
+> Подключение к Telegram через прокси по протоколу MTProto блокируется на территории России
+
 Прокси для Telegram
 
 🔗 https://raw.githubusercontent.com/uthef/v2ray-lists/refs/heads/main/tg_blacklist.txt
