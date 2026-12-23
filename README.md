@@ -10,14 +10,24 @@
 Представленные ссылки можно импортировать в различные клиенты, такие как v2rayN и Happ, для автоматического получения списков серверов.
 
 ### BLACK FULL
-Обход чёрных списков
+Обход чёрных списков: полный пул
 
 🔗 https://raw.githubusercontent.com/uthef/v2ray-lists/refs/heads/main/BLACK_FULL.txt
 
+### BLACK LTE
+Обход чёрных списков: отфильтрованный пул конфигураций с наименьшей латентностью
+
+🔗 https://raw.githubusercontent.com/uthef/v2ray-lists/refs/heads/main/BLACK_LTE.txt
+
 ### WHITE FULL
-Обход белых списков
+Обход белых списков: полный пул
 
 🔗 https://raw.githubusercontent.com/uthef/v2ray-lists/refs/heads/main/WHITE_FULL.txt
+
+### WHITE LITE
+Обход белых списков: отфильтрованный пул конфигураций с наименьшей латентностью
+
+🔗 https://raw.githubusercontent.com/uthef/v2ray-lists/refs/heads/main/WHITE_LITE.txt
 
 ### MTProto
 Прокси для Telegram
