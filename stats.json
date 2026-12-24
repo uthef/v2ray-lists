@@ -1,28 +1,28 @@
 {
-  "last_global_update": "16:04 (UTC+3) | Dec 24, 2026",
+  "last_global_update": "18:04 (UTC+3) | Dec 24, 2026",
   "files": {
     "mtproto": {
       "white_count": 0,
       "black_count": 755,
-      "updated": "16:04 (UTC+3) | Dec 24, 2026"
+      "updated": "18:04 (UTC+3) | Dec 24, 2026"
     }
   },
   "configs": {
     "black": {
-      "count": 2409,
-      "updated": "16:04 (UTC+3) | Dec 24, 2026"
+      "count": 2456,
+      "updated": "18:04 (UTC+3) | Dec 24, 2026"
     },
     "black_lte": {
-      "count": 748,
-      "updated": "16:04 (UTC+3) | Dec 24, 2026"
+      "count": 749,
+      "updated": "18:04 (UTC+3) | Dec 24, 2026"
     },
     "white_full": {
-      "count": 334,
-      "updated": "16:04 (UTC+3) | Dec 24, 2026"
+      "count": 351,
+      "updated": "18:04 (UTC+3) | Dec 24, 2026"
     },
     "white_lite": {
-      "count": 76,
-      "updated": "16:04 (UTC+3) | Dec 24, 2026"
+      "count": 87,
+      "updated": "18:04 (UTC+3) | Dec 24, 2026"
     }
   }
 }
