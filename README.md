@@ -14,20 +14,28 @@
 
 🔗 https://raw.githubusercontent.com/uthef/v2ray-lists/refs/heads/main/BLACK_FULL.txt
 
+<img src="qr-codes/BLACK_FULL.png" alt="QR code" width="250">
+
 ### BLACK LTE
 Обход чёрных списков: отфильтрованный пул конфигураций с наименьшей латентностью
 
 🔗 https://raw.githubusercontent.com/uthef/v2ray-lists/refs/heads/main/BLACK_LTE.txt
+
+<img src="qr-codes/BLACK_LTE.png" alt="QR code" width="250">
 
 ### WHITE FULL
 Обход белых списков: полный пул
 
 🔗 https://raw.githubusercontent.com/uthef/v2ray-lists/refs/heads/main/WHITE_FULL.txt
 
+<img src="qr-codes/WHITE_FULL.png" alt="QR code" width="250">
+
 ### WHITE LITE
 Обход белых списков: отфильтрованный пул конфигураций с наименьшей латентностью
 
 🔗 https://raw.githubusercontent.com/uthef/v2ray-lists/refs/heads/main/WHITE_LITE.txt
+
+<img src="qr-codes/WHITE_LITE.png" alt="QR code" width="250">
 
 ### MTProto
 > [!WARNING]
@@ -36,3 +44,5 @@
 Прокси для Telegram
 
 🔗 https://raw.githubusercontent.com/uthef/v2ray-lists/refs/heads/main/tg_blacklist.txt
+
+<img src="qr-codes/tg_blacklist.png" alt="QR code" width="250">
