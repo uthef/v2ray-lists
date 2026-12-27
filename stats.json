@@ -1,6 +1,6 @@
 {
-  "last_global_update": "13:11 (UTC+3) | Dec 27, 2026",
-  "last_global_update_timestamp": 1798366299.0475297,
+  "last_global_update": "14:15 (UTC+3) | Dec 27, 2026",
+  "last_global_update_timestamp": 1798370146.7954571,
   "files": {
     "mtproto": {
       "white_count": 0,
@@ -9,16 +9,16 @@
   },
   "configs": {
     "black": {
-      "count": 3346
+      "count": 3317
     },
     "black_lte": {
-      "count": 648
+      "count": 661
     },
     "white_full": {
-      "count": 384
+      "count": 391
     },
     "white_lite": {
-      "count": 126
+      "count": 125
     }
   }
 }
