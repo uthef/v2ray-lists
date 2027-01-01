@@ -4,7 +4,15 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- name: 🇷🇺 Россия VLESS-95.129.236.171-001
+- name: 🇷🇺 Россия HYSTERIA2-ee.chick-chirik.com-001
+  type: hysteria2
+  server: ee.chick-chirik.com
+  port: 443
+  password: 7e3b4184-f063-4625-8686-9f7ff82818b5
+  udp: true
+  sni: nl.chick-chirik.com
+  skip-cert-verify: true
+- name: 🇷🇺 Россия VLESS-95.129.236.171-002
   type: vless
   server: 95.129.236.171
   port: 443
@@ -19,75 +27,7 @@ proxies:
     path: /videos/session/mp4
     headers:
       Host: start.console.pc-club.app
-- name: 🇷🇺 Россия VLESS-94.139.255.113-002
-  type: vless
-  server: 94.139.255.113
-  port: 443
-  uuid: 93c50da5-5ed9-42cc-92aa-8cc45678dc47
-  udp: true
-  encryption: none
-  tls: true
-  servername: akvabur-kaluga.online
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /checkout/step/_QWvk0zBjR-L
-- name: 🇷🇺 Россия VLESS-79.174.92.10-003
-  type: vless
-  server: 79.174.92.10
-  port: 443
-  uuid: e328d380-cfa4-4396-bde8-bba370a64bfb
-  udp: true
-  encryption: none
-  tls: true
-  servername: data-1.1984vpn.ru
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: iS0HfYXNEjGXSYLLNBY_uc2ILSfOqqMpgKb_29jMxWI
-    short-id: 4640a2f00a8b7e02
-- name: 🇷🇺 Россия VLESS-81.163.22.118-004
-  type: vless
-  server: 81.163.22.118
-  port: 443
-  uuid: aad8f18e-9ec8-42a7-8b9b-738b22ac9e18
-  udp: true
-  encryption: none
-  tls: true
-  servername: get.videostreamer.ru
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  network: grpc
-  reality-opts:
-    public-key: r3YuHAE5GxO2URYSEJGfOmS8gB2alPns-dKg1vFp1So
-    short-id: cce3fa8e19a5df
-- name: 🇷🇺 Россия VLESS-188.225.62.37-005
-  type: vless
-  server: 188.225.62.37
-  port: 443
-  uuid: 2c7a965b-87a4-448f-af92-170ce3fcbd4c
-  udp: true
-  encryption: none
-  tls: true
-  servername: xcterm.com
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: xcterm.se
-- name: 🇷🇺 Россия VLESS-46.243.142.212-006
-  type: vless
-  server: 46.243.142.212
-  port: 443
-  uuid: 93c50da5-5ed9-42cc-92aa-8cc45678dc47
-  udp: true
-  encryption: none
-  tls: true
-  servername: agrosnab-stv.biz
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /checkout/step/MWeiRsOvUZDA
-- name: 🇷🇺 Россия VLESS-81.163.22.118-007
+- name: 🇷🇺 Россия VLESS-81.163.22.118-003
   type: vless
   server: 81.163.22.118
   port: 443
@@ -102,7 +42,33 @@ proxies:
   reality-opts:
     public-key: r3YuHAE5GxO2URYSEJGfOmS8gB2alPns-dKg1vFp1So
     short-id: cce3fa8e19a5df
-- name: 🇷🇺 Россия VLESS-178.248.232.105-008
+- name: 🇷🇺 Россия VLESS-188.225.62.37-004
+  type: vless
+  server: 188.225.62.37
+  port: 443
+  uuid: 2c7a965b-87a4-448f-af92-170ce3fcbd4c
+  udp: true
+  encryption: none
+  tls: true
+  servername: xcterm.com
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: xcterm.se
+- name: 🇷🇺 Россия VLESS-193.58.179.194-005
+  type: vless
+  server: 193.58.179.194
+  port: 443
+  uuid: 024da655-b828-4101-99a6-01510665d374
+  udp: true
+  encryption: none
+  tls: true
+  servername: www.fototirazh-vrn.store
+  client-fingerprint: android
+  network: ws
+  ws-opts:
+    path: /api/v2/session/jo1tuVWxqpHt
+- name: 🇷🇺 Россия VLESS-178.248.232.105-006
   type: vless
   server: 178.248.232.105
   port: 55443
@@ -116,20 +82,7 @@ proxies:
   reality-opts:
     public-key: UoWXZIbLDIDA1opu4ekUYLNWgci5gLgghMJ07ApYTGo
     short-id: 228c1a2e913d1f05
-- name: 🇷🇺 Россия VLESS-45.9.24.38-009
-  type: vless
-  server: 45.9.24.38
-  port: 443
-  uuid: 93c50da5-5ed9-42cc-92aa-8cc45678dc47
-  udp: true
-  encryption: none
-  tls: true
-  servername: instrumentarii.cc
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /assets/chunk/RK4XPke4GnPL
-- name: 🇷🇺 Россия VLESS-178.248.232.105-010
+- name: 🇷🇺 Россия VLESS-178.248.232.105-007
   type: vless
   server: 178.248.232.105
   port: 55443
@@ -143,6 +96,47 @@ proxies:
   reality-opts:
     public-key: UoWXZIbLDIDA1opu4ekUYLNWgci5gLgghMJ07ApYTGo
     short-id: 228c1a2e913d1f05
+- name: 🇷🇺 Россия VLESS-193.58.179.194-008
+  type: vless
+  server: 193.58.179.194
+  port: 443
+  uuid: 024da655-b828-4101-99a6-01510665d374
+  udp: true
+  encryption: none
+  tls: true
+  servername: www.fototirazh-vrn.store
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /api/v2/session/jo1tuVWxqpHt
+- name: 🇷🇺 Россия VLESS-193.58.179.194-009
+  type: vless
+  server: 193.58.179.194
+  port: 443
+  uuid: 024da655-b828-4101-99a6-01510665d374
+  udp: true
+  encryption: none
+  tls: true
+  servername: www.fototirazh-vrn.store
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /api/v2/session/jo1tuVWxqpHt
+- name: 🇷🇺 Россия VLESS-81.163.22.118-010
+  type: vless
+  server: 81.163.22.118
+  port: 443
+  uuid: aad8f18e-9ec8-42a7-8b9b-738b22ac9e18
+  udp: true
+  encryption: none
+  tls: true
+  servername: get.videostreamer.ru
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  network: grpc
+  reality-opts:
+    public-key: r3YuHAE5GxO2URYSEJGfOmS8gB2alPns-dKg1vFp1So
+    short-id: cce3fa8e19a5df
 - name: 🇷🇺 Россия VLESS-84.201.130.224-011
   type: vless
   server: 84.201.130.224
@@ -171,77 +165,7 @@ proxies:
   reality-opts:
     public-key: gNtMcbWBz1AeV6giQ5gPUrKLJPDFJsilotaoYPxr-Bg
     short-id: 27edb008
-- name: 🇷🇺 Россия VLESS-83.166.236.32-013
-  type: vless
-  server: 83.166.236.32
-  port: 8443
-  uuid: 1dcea73b-a19f-4c6f-8878-ba4f4b9bd49a
-  udp: true
-  encryption: none
-  tls: true
-  servername: tradingview.com
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 7zd9mJilgjOrg_ohtw23Vmio-pdnYqeP_r-kiWt87Cg
-    short-id: f4b4a6365558ea2e
-- name: 🇷🇺 Россия VLESS-83.166.236.32-014
-  type: vless
-  server: 83.166.236.32
-  port: 443
-  uuid: 5ac98ff9-c465-4dae-aa67-7b91de454029
-  udp: true
-  encryption: none
-  tls: true
-  servername: tradingview.com
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 7zd9mJilgjOrg_ohtw23Vmio-pdnYqeP_r-kiWt87Cg
-    short-id: 8ba12e75110b7a9c
-- name: 🇷🇺 Россия VLESS-158.160.199.84-015
-  type: vless
-  server: 158.160.199.84
-  port: 443
-  uuid: a97ee459-1c1b-4136-87ee-f6a73f987227
-  udp: true
-  encryption: none
-  tls: true
-  servername: tradingview.com
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: zr8_rtHm86s_G1gfRwNtunStGngYZSdYkA3PyBFXpDg
-    short-id: 28047c78b3f5ee2c
-- name: 🇷🇺 Россия VLESS-51.250.34.141-016
-  type: vless
-  server: 51.250.34.141
-  port: 443
-  uuid: 7d39c92f-abae-46ff-a669-9e4d1e7e8a62
-  udp: true
-  encryption: none
-  tls: true
-  servername: ads.x5.ru
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: LHcascaxOxugVSALgsYx46nB-vuhT7ANOneu0xb6SzQ
-    short-id: 3b25133dd9e5c23f
-- name: 🇷🇺 Россия VLESS-185.130.115.250-017
-  type: vless
-  server: 185.130.115.250
-  port: 443
-  uuid: 7d39c92f-abae-46ff-a669-9e4d1e7e8a62
-  udp: true
-  encryption: none
-  tls: true
-  servername: max.ru
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: LHcascaxOxugVSALgsYx46nB-vuhT7ANOneu0xb6SzQ
-    short-id: 3b25133dd9e5c23f
-- name: 🇷🇺 Россия VLESS-130.193.56.74-018
+- name: 🇷🇺 Россия VLESS-130.193.56.74-013
   type: vless
   server: 130.193.56.74
   port: 443
@@ -255,7 +179,35 @@ proxies:
   reality-opts:
     public-key: 0rPvIBbfmdq3YJkkNGc8p7t-1zme85V-nj3v8ekm4DE
     short-id: 1b3de616b36b1233
-- name: 🇫🇷 Франция VLESS-89.208.113.16-019
+- name: 🇷🇺 Россия VLESS-158.160.199.84-014
+  type: vless
+  server: 158.160.199.84
+  port: 443
+  uuid: a97ee459-1c1b-4136-87ee-f6a73f987227
+  udp: true
+  encryption: none
+  tls: true
+  servername: tradingview.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: zr8_rtHm86s_G1gfRwNtunStGngYZSdYkA3PyBFXpDg
+    short-id: 28047c78b3f5ee2c
+- name: 🇷🇺 Россия VLESS-83.166.236.32-015
+  type: vless
+  server: 83.166.236.32
+  port: 443
+  uuid: 5ac98ff9-c465-4dae-aa67-7b91de454029
+  udp: true
+  encryption: none
+  tls: true
+  servername: tradingview.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 7zd9mJilgjOrg_ohtw23Vmio-pdnYqeP_r-kiWt87Cg
+    short-id: 8ba12e75110b7a9c
+- name: 🇫🇷 Франция VLESS-89.208.113.16-016
   type: vless
   server: 89.208.113.16
   port: 443
@@ -265,20 +217,61 @@ proxies:
   tls: false
   servername: ''
   client-fingerprint: chrome
-- name: 🇷🇺 Россия VLESS-94.241.140.27-020
+- name: 🇷🇺 Россия VLESS-51.250.34.141-017
   type: vless
-  server: 94.241.140.27
-  port: 9446
-  uuid: 7f99bae9-82c0-4bfd-beb9-05f3aa703cde
+  server: 51.250.34.141
+  port: 443
+  uuid: 7d39c92f-abae-46ff-a669-9e4d1e7e8a62
   udp: true
   encryption: none
   tls: true
-  servername: moskva.taximaxim.ru
-  client-fingerprint: ios
+  servername: ads.x5.ru
+  client-fingerprint: chrome
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: fx0SLgGEJiIDUdzxUGJb7jfB9jImHhVVus37d1_7bA8
-    short-id: 09a2b7070922e8e2
+    public-key: LHcascaxOxugVSALgsYx46nB-vuhT7ANOneu0xb6SzQ
+    short-id: 3b25133dd9e5c23f
+- name: 🇷🇺 Россия VLESS-83.166.236.32-018
+  type: vless
+  server: 83.166.236.32
+  port: 8443
+  uuid: 1dcea73b-a19f-4c6f-8878-ba4f4b9bd49a
+  udp: true
+  encryption: none
+  tls: true
+  servername: tradingview.com
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 7zd9mJilgjOrg_ohtw23Vmio-pdnYqeP_r-kiWt87Cg
+    short-id: f4b4a6365558ea2e
+- name: 🇷🇺 Россия VLESS-185.130.115.250-019
+  type: vless
+  server: 185.130.115.250
+  port: 443
+  uuid: 7d39c92f-abae-46ff-a669-9e4d1e7e8a62
+  udp: true
+  encryption: none
+  tls: true
+  servername: max.ru
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: LHcascaxOxugVSALgsYx46nB-vuhT7ANOneu0xb6SzQ
+    short-id: 3b25133dd9e5c23f
+- name: 🇷🇺 Россия VLESS-static.cloud.api.nexusme.cc-020
+  type: vless
+  server: static.cloud.api.nexusme.cc
+  port: 443
+  uuid: b4cdf0ca-e01d-4ab5-9ec9-27d9402be256
+  udp: true
+  encryption: none
+  tls: true
+  servername: static.cloud.api.nexusme.cc
+  client-fingerprint: android
+  network: ws
+  ws-opts:
+    path: /ws/notify/817522358
 - name: 🇷🇺 Россия VLESS-81.163.22.118-021
   type: vless
   server: 81.163.22.118
@@ -288,41 +281,28 @@ proxies:
   encryption: none
   tls: true
   servername: get.videostreamer.ru
-  client-fingerprint: edge
+  client-fingerprint: ios
   flow: xtls-rprx-vision
   network: grpc
   reality-opts:
     public-key: r3YuHAE5GxO2URYSEJGfOmS8gB2alPns-dKg1vFp1So
     short-id: cce3fa8e19a5df
-- name: 🇷🇺 Россия VLESS-94.241.140.27-022
+- name: 🇷🇺 Россия VLESS-static.cloud.api.nexusme.cc-022
   type: vless
-  server: 94.241.140.27
-  port: 9446
-  uuid: 7f99bae9-82c0-4bfd-beb9-05f3aa703cde
+  server: static.cloud.api.nexusme.cc
+  port: 443
+  uuid: b4cdf0ca-e01d-4ab5-9ec9-27d9402be256
   udp: true
   encryption: none
   tls: true
-  servername: moskva.taximaxim.ru
-  client-fingerprint: safari
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: fx0SLgGEJiIDUdzxUGJb7jfB9jImHhVVus37d1_7bA8
-    short-id: 09a2b7070922e8e2
-- name: 🇷🇺 Россия VLESS-94.241.140.27-023
-  type: vless
-  server: 94.241.140.27
-  port: 9446
-  uuid: 7f99bae9-82c0-4bfd-beb9-05f3aa703cde
-  udp: true
-  encryption: none
-  tls: true
-  servername: moskva.taximaxim.ru
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: fx0SLgGEJiIDUdzxUGJb7jfB9jImHhVVus37d1_7bA8
-    short-id: 09a2b7070922e8e2
-- name: 🇷🇺 Россия VLESS-81.163.22.118-024
+  servername: static.cloud.api.nexusme.cc
+  client-fingerprint: android
+  network: ws
+  ws-opts:
+    path: /ws/notify/817522358
+    headers:
+      Host: static.cloud.api.nexusme.cc
+- name: 🇷🇺 Россия VLESS-81.163.22.118-023
   type: vless
   server: 81.163.22.118
   port: 443
@@ -337,97 +317,111 @@ proxies:
   reality-opts:
     public-key: r3YuHAE5GxO2URYSEJGfOmS8gB2alPns-dKg1vFp1So
     short-id: cce3fa8e19a5df
-- name: 🇷🇺 Россия VLESS-rkn.gov.ru-025
+- name: 🇷🇺 Россия VLESS-66.90.91.164-024
   type: vless
-  server: rkn.gov.ru
-  port: 80
-  uuid: a0b7674b-5cd5-4968-9caa-4668dcc15476
+  server: 66.90.91.164
+  port: 443
+  uuid: 2e6cdffc-e2b1-4191-a90f-1dda25837913
   udp: true
   encryption: none
-  tls: false
-  servername: ''
-  client-fingerprint: chrome
-- name: 🇷🇺 Россия VLESS-rkn.gov.ru-026
+  tls: true
+  servername: 2e6cdffc.ferrin.uk
+  client-fingerprint: safari
+  network: xhttp
+- name: 🇷🇺 Россия VLESS-66.90.91.164-025
   type: vless
-  server: rkn.gov.ru
-  port: 80
-  uuid: 4c9ef089-9f28-4aee-8f06-98c9a318a10a
+  server: 66.90.91.164
+  port: 443
+  uuid: 2e6cdffc-e2b1-4191-a90f-1dda25837913
   udp: true
   encryption: none
-  tls: false
-  servername: ''
-  client-fingerprint: chrome
-- name: 🇷🇺 Россия VLESS-rkn.gov.ru-027
+  tls: true
+  servername: 2e6cdffc.ferrin.uk
+  client-fingerprint: edge
+  network: xhttp
+- name: 🇷🇺 Россия VLESS-static.cloud.api.nexusme.cc-026
   type: vless
-  server: rkn.gov.ru
-  port: 80
-  uuid: 88ac2e97-2250-4757-ba38-86ef1d9d55bc
+  server: static.cloud.api.nexusme.cc
+  port: 443
+  uuid: b4cdf0ca-e01d-4ab5-9ec9-27d9402be256
   udp: true
   encryption: none
-  tls: false
-  servername: ''
-  client-fingerprint: chrome
-- name: 🇷🇺 Россия VLESS-rkn.gov.ru-028
+  tls: true
+  servername: static.cloud.api.nexusme.cc
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /ws/notify/817522358
+- name: 🇷🇺 Россия VLESS-static.cloud.api.nexusme.cc-027
   type: vless
-  server: rkn.gov.ru
-  port: 80
-  uuid: 51423c78-d777-4c89-8823-a975837bf610
+  server: static.cloud.api.nexusme.cc
+  port: 443
+  uuid: b4cdf0ca-e01d-4ab5-9ec9-27d9402be256
   udp: true
   encryption: none
-  tls: false
-  servername: ''
-  client-fingerprint: chrome
-- name: 🇷🇺 Россия VLESS-rkn.gov.ru-029
+  tls: true
+  servername: static.cloud.api.nexusme.cc
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /ws/notify/817522358
+    headers:
+      Host: static.cloud.api.nexusme.cc
+- name: 🇷🇺 Россия VLESS-static.cloud.api.nexusme.cc-028
   type: vless
-  server: rkn.gov.ru
-  port: 80
-  uuid: 2b8677a1-0a5c-48b3-b352-794f913d6842
+  server: static.cloud.api.nexusme.cc
+  port: 443
+  uuid: b4cdf0ca-e01d-4ab5-9ec9-27d9402be256
   udp: true
   encryption: none
-  tls: false
-  servername: ''
-  client-fingerprint: chrome
-- name: 🇷🇺 Россия VLESS-rkn.gov.ru-030
+  tls: true
+  servername: static.cloud.api.nexusme.cc
+  client-fingerprint: safari
+  network: ws
+  ws-opts:
+    path: /ws/notify/817522358
+    headers:
+      Host: static.cloud.api.nexusme.cc
+- name: 🇷🇺 Россия VLESS-66.90.91.164-029
   type: vless
-  server: rkn.gov.ru
-  port: 80
-  uuid: 1aaa5a36-89e0-4e1b-9c9c-2026067a7905
+  server: 66.90.91.164
+  port: 443
+  uuid: 2e6cdffc-e2b1-4191-a90f-1dda25837913
   udp: true
   encryption: none
-  tls: false
-  servername: ''
-  client-fingerprint: chrome
-- name: 🇷🇺 Россия VLESS-rkn.gov.ru-031
+  tls: true
+  servername: 2e6cdffc.ferrin.uk
+  client-fingerprint: firefox
+  network: xhttp
+- name: 🇷🇺 Россия VLESS-81.163.22.118-030
   type: vless
-  server: rkn.gov.ru
-  port: 80
-  uuid: eecc5124-8562-4863-9364-64882b14cd5b
+  server: 81.163.22.118
+  port: 443
+  uuid: aad8f18e-9ec8-42a7-8b9b-738b22ac9e18
   udp: true
   encryption: none
-  tls: false
-  servername: ''
-  client-fingerprint: chrome
+  tls: true
+  servername: get.videostreamer.ru
+  client-fingerprint: edge
+  flow: xtls-rprx-vision
+  network: grpc
+  reality-opts:
+    public-key: r3YuHAE5GxO2URYSEJGfOmS8gB2alPns-dKg1vFp1So
+    short-id: cce3fa8e19a5df
+- name: 🇷🇺 Россия VLESS-static.cloud.api.nexusme.cc-031
+  type: vless
+  server: static.cloud.api.nexusme.cc
+  port: 443
+  uuid: b4cdf0ca-e01d-4ab5-9ec9-27d9402be256
+  udp: true
+  encryption: none
+  tls: true
+  servername: static.cloud.api.nexusme.cc
+  client-fingerprint: safari
+  network: ws
+  ws-opts:
+    path: /ws/notify/817522358
 - name: 🇷🇺 Россия VLESS-rkn.gov.ru-032
-  type: vless
-  server: rkn.gov.ru
-  port: 80
-  uuid: 8b98167c-5602-4cc0-808e-2b86b2224c4e
-  udp: true
-  encryption: none
-  tls: false
-  servername: ''
-  client-fingerprint: chrome
-- name: 🇷🇺 Россия VLESS-rkn.gov.ru-033
-  type: vless
-  server: rkn.gov.ru
-  port: 80
-  uuid: 1d437984-ad02-4e5b-abcc-51d98a4a76c5
-  udp: true
-  encryption: none
-  tls: false
-  servername: ''
-  client-fingerprint: chrome
-- name: 🇷🇺 Россия VLESS-rkn.gov.ru-034
   type: vless
   server: rkn.gov.ru
   port: 80
@@ -437,14 +431,87 @@ proxies:
   tls: false
   servername: ''
   client-fingerprint: chrome
-- name: 🇩🇪 Германия SS-8.209.115.219-035
-  type: ss
-  server: 8.209.115.219
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: 🇷🇺 Россия VLESS-rkn.gov.ru-033
+  type: vless
+  server: rkn.gov.ru
+  port: 80
+  uuid: a0b7674b-5cd5-4968-9caa-4668dcc15476
   udp: true
-- name: 🇷🇺 Россия VLESS-ru-kz.x8lab.org-036
+  encryption: none
+  tls: false
+  servername: ''
+  client-fingerprint: chrome
+- name: 🇷🇺 Россия VLESS-rkn.gov.ru-034
+  type: vless
+  server: rkn.gov.ru
+  port: 80
+  uuid: 2b8677a1-0a5c-48b3-b352-794f913d6842
+  udp: true
+  encryption: none
+  tls: false
+  servername: ''
+  client-fingerprint: chrome
+- name: 🇷🇺 Россия VLESS-rkn.gov.ru-035
+  type: vless
+  server: rkn.gov.ru
+  port: 80
+  uuid: 8b98167c-5602-4cc0-808e-2b86b2224c4e
+  udp: true
+  encryption: none
+  tls: false
+  servername: ''
+  client-fingerprint: chrome
+- name: 🇷🇺 Россия VLESS-rkn.gov.ru-036
+  type: vless
+  server: rkn.gov.ru
+  port: 80
+  uuid: 1d437984-ad02-4e5b-abcc-51d98a4a76c5
+  udp: true
+  encryption: none
+  tls: false
+  servername: ''
+  client-fingerprint: chrome
+- name: 🇷🇺 Россия VLESS-rkn.gov.ru-037
+  type: vless
+  server: rkn.gov.ru
+  port: 80
+  uuid: fbe83c06-2a72-4e66-9c1d-9cf6d1910cca
+  udp: true
+  encryption: none
+  tls: false
+  servername: ''
+  client-fingerprint: chrome
+- name: 🇷🇺 Россия VLESS-rkn.gov.ru-038
+  type: vless
+  server: rkn.gov.ru
+  port: 80
+  uuid: 51423c78-d777-4c89-8823-a975837bf610
+  udp: true
+  encryption: none
+  tls: false
+  servername: ''
+  client-fingerprint: chrome
+- name: 🇷🇺 Россия VLESS-rkn.gov.ru-039
+  type: vless
+  server: rkn.gov.ru
+  port: 80
+  uuid: 88ac2e97-2250-4757-ba38-86ef1d9d55bc
+  udp: true
+  encryption: none
+  tls: false
+  servername: ''
+  client-fingerprint: chrome
+- name: 🇷🇺 Россия VLESS-rkn.gov.ru-040
+  type: vless
+  server: rkn.gov.ru
+  port: 80
+  uuid: 4c9ef089-9f28-4aee-8f06-98c9a318a10a
+  udp: true
+  encryption: none
+  tls: false
+  servername: ''
+  client-fingerprint: chrome
+- name: 🇷🇺 Россия VLESS-ru-kz.x8lab.org-041
   type: vless
   server: ru-kz.x8lab.org
   port: 443
@@ -459,187 +526,222 @@ proxies:
   reality-opts:
     public-key: k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ
     short-id: c44bcdb731f12c41
-- name: 🇩🇪 Германия SS-64.204.147.216-037
+- name: 🇩🇪 Германия SS-8.209.115.219-042
   type: ss
-  server: 64.204.147.216
+  server: 8.209.115.219
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+- name: 🇬🇧 Великобритания SS-185.176.206.18-043
+  type: ss
+  server: 185.176.206.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇪🇬 Египет SS-87.83.235.9-038
-  type: ss
-  server: 87.83.235.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇸 Исландия SS-158.173.199.18-039
-  type: ss
-  server: 158.173.199.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇳🇱 Нидерланды SS-217.217.212.27-040
-  type: ss
-  server: 217.217.212.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 Великобритания SS-82.153.62.154-041
-  type: ss
-  server: 82.153.62.154
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇪🇸 Испания SS-80.174.120.9-042
-  type: ss
-  server: 80.174.120.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 Великобритания SS-82.153.62.181-043
-  type: ss
-  server: 82.153.62.181
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 США SS-174.140.226.228-044
-  type: ss
-  server: 174.140.226.228
-  port: 45341
-  cipher: chacha20-ietf-poly1305
-  password: 8Xv8eT5THS7ciPUVPrrT6TbhQkJPp1VjN2Bm2qnCQFbpwJAA2HrBkWDK9k5oaAYipzDT3EpvXWQB2hzPLhW28Y1Esq1bkY2v
-  udp: true
-- name: 🇨🇭 Швейцария SS-178.83.209.27-045
-  type: ss
-  server: 178.83.209.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇳🇱 Нидерланды SS-217.217.212.18-046
-  type: ss
-  server: 217.217.212.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇳🇱 Нидерланды SS-leviko-nl1782.shopingggg.ir-047
+- name: 🇳🇱 Нидерланды SS-leviko-nl1782.shopingggg.ir-044
   type: ss
   server: leviko-nl1782.shopingggg.ir
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇳🇱 Нидерланды SS-89.222.112.201-048
+- name: 🇺🇸 США SS-174.140.226.228-045
   type: ss
-  server: 89.222.112.201
+  server: 174.140.226.228
+  port: 45341
+  cipher: chacha20-ietf-poly1305
+  password: 8Xv8eT5THS7ciPUVPrrT6TbhQkJPp1VjN2Bm2qnCQFbpwJAA2HrBkWDK9k5oaAYipzDT3EpvXWQB2hzPLhW28Y1Esq1bkY2v
+  udp: true
+- name: 🇨🇭 Швейцария SS-178.94.213.9-046
+  type: ss
+  server: 178.94.213.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇳🇱 Нидерланды SS-188.221.171.18-049
+- name: 🇨🇿 Чехия SS-152.233.16.130-047
   type: ss
-  server: 188.221.171.18
+  server: 152.233.16.130
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇬🇧 Великобритания SS-82.110.60.36-050
+- name: 🇳🇱 Нидерланды SS-217.217.212.27-048
   type: ss
-  server: 82.110.60.36
+  server: 217.217.212.27
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇪🇸 Испания SS-80.174.120.18-051
+- name: 🇦🇪 ОАЭ SS-151.247.88.27-049
   type: ss
-  server: 80.174.120.18
+  server: 151.247.88.27
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇬🇧 Великобритания SS-82.110.60.108-052
+- name: 🇬🇧 Великобритания SS-82.153.62.181-050
   type: ss
-  server: 82.110.60.108
+  server: 82.153.62.181
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇫🇷 Франция SS-178.93.91.9-053
+- name: 🇳🇱 Нидерланды SS-leviko-nl8644.shopingggg.ir-051
   type: ss
-  server: 178.93.91.9
+  server: leviko-nl8644.shopingggg.ir
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇫🇷 Франция SS-23.162.152.101-054
-  type: ss
-  server: 23.162.152.101
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇳🇱 Нидерланды SS-89.222.112.206-055
-  type: ss
-  server: 89.222.112.206
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 Германия SS-151.242.31.171-056
-  type: ss
-  server: 151.242.31.171
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 Германия SS-64.204.147.144-057
-  type: ss
-  server: 64.204.147.144
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 Великобритания SS-82.153.233.72-058
-  type: ss
-  server: 82.153.233.72
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇷🇺 Россия SS-136.176.124.9-059
+- name: 🇷🇺 Россия SS-136.176.124.9-052
   type: ss
   server: 136.176.124.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇩🇪 Германия SS-64.204.147.234-060
+- name: 🇬🇧 Великобритания SS-158.173.134.9-053
   type: ss
-  server: 64.204.147.234
+  server: 158.173.134.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇬🇧 Великобритания SS-149.7.16.64-061
+- name: 🇩🇪 Германия SS-64.204.147.108-054
   type: ss
-  server: 149.7.16.64
+  server: 64.204.147.108
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇫🇷 Франция SS-38.109.228.250-062
+- name: 🇳🇱 Нидерланды SS-147.90.31.18-055
   type: ss
-  server: 38.109.228.250
+  server: 147.90.31.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 США SS-104.224.80.123-056
+  type: ss
+  server: 104.224.80.123
+  port: 48048
+  cipher: chacha20-ietf-poly1305
+  password: wtrTx2LG4p1e237J4TyDWm8ubRE7j6mxPjjtr4CvMNqG23kMfzoiNSdgqfaTTkDe95whzu2wR11egEjwWn5Qg3AAYMrKTCsj
+  udp: true
+- name: 🇫🇷 Франция SS-178.93.91.18-057
+  type: ss
+  server: 178.93.91.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇱 Нидерланды SS-217.217.212.45-058
+  type: ss
+  server: 217.217.212.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 Италия SS-202.50.253.128-059
+  type: ss
+  server: 202.50.253.128
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇪🇸 Испания SS-93.177.115.81-060
+  type: ss
+  server: 93.177.115.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 Германия SS-217.216.246.9-061
+  type: ss
+  server: 217.216.246.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 Великобритания SS-172.99.190.13-062
+  type: ss
+  server: 172.99.190.13
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 Италия SS-202.50.253.137-063
+  type: ss
+  server: 202.50.253.137
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 Швейцария SS-178.94.213.18-064
+  type: ss
+  server: 178.94.213.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 Великобритания SS-149.7.16.122-065
+  type: ss
+  server: 149.7.16.122
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇰🇿 Казахстан SS-136.176.125.9-066
+  type: ss
+  server: 136.176.125.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇱 Нидерланды SS-89.222.112.201-067
+  type: ss
+  server: 89.222.112.201
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇱 Нидерланды SS-188.221.171.18-068
+  type: ss
+  server: 188.221.171.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇮 Финляндия SS-107.149.35.18-069
+  type: ss
+  server: 107.149.35.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 Германия SS-64.204.147.216-070
+  type: ss
+  server: 64.204.147.216
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇱 Нидерланды SS-217.217.212.36-071
+  type: ss
+  server: 217.217.212.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 США SS-216.172.144.199-072
+  type: ss
+  server: 216.172.144.199
+  port: 40643
+  cipher: chacha20-ietf-poly1305
+  password: Xd4G9xn7AgT88msCYC9MZfavMUqd3dWFNAvswi6KfaD9YcexptMbPn4cSECEMzDgvAMomAWJHyweqJer99ssMVYGH6TK8k4c
   udp: true
 proxy-groups:
 - name: PROXY
@@ -647,136 +749,156 @@ proxy-groups:
   proxies:
   - AUTO
   - DIRECT
-  - 🇷🇺 Россия VLESS-95.129.236.171-001
-  - 🇷🇺 Россия VLESS-94.139.255.113-002
-  - 🇷🇺 Россия VLESS-79.174.92.10-003
-  - 🇷🇺 Россия VLESS-81.163.22.118-004
-  - 🇷🇺 Россия VLESS-188.225.62.37-005
-  - 🇷🇺 Россия VLESS-46.243.142.212-006
-  - 🇷🇺 Россия VLESS-81.163.22.118-007
-  - 🇷🇺 Россия VLESS-178.248.232.105-008
-  - 🇷🇺 Россия VLESS-45.9.24.38-009
-  - 🇷🇺 Россия VLESS-178.248.232.105-010
+  - 🇷🇺 Россия HYSTERIA2-ee.chick-chirik.com-001
+  - 🇷🇺 Россия VLESS-95.129.236.171-002
+  - 🇷🇺 Россия VLESS-81.163.22.118-003
+  - 🇷🇺 Россия VLESS-188.225.62.37-004
+  - 🇷🇺 Россия VLESS-193.58.179.194-005
+  - 🇷🇺 Россия VLESS-178.248.232.105-006
+  - 🇷🇺 Россия VLESS-178.248.232.105-007
+  - 🇷🇺 Россия VLESS-193.58.179.194-008
+  - 🇷🇺 Россия VLESS-193.58.179.194-009
+  - 🇷🇺 Россия VLESS-81.163.22.118-010
   - 🇷🇺 Россия VLESS-84.201.130.224-011
   - 🇷🇺 Россия VLESS-84.201.145.188-012
-  - 🇷🇺 Россия VLESS-83.166.236.32-013
-  - 🇷🇺 Россия VLESS-83.166.236.32-014
-  - 🇷🇺 Россия VLESS-158.160.199.84-015
-  - 🇷🇺 Россия VLESS-51.250.34.141-016
-  - 🇷🇺 Россия VLESS-185.130.115.250-017
-  - 🇷🇺 Россия VLESS-130.193.56.74-018
-  - 🇫🇷 Франция VLESS-89.208.113.16-019
-  - 🇷🇺 Россия VLESS-94.241.140.27-020
+  - 🇷🇺 Россия VLESS-130.193.56.74-013
+  - 🇷🇺 Россия VLESS-158.160.199.84-014
+  - 🇷🇺 Россия VLESS-83.166.236.32-015
+  - 🇫🇷 Франция VLESS-89.208.113.16-016
+  - 🇷🇺 Россия VLESS-51.250.34.141-017
+  - 🇷🇺 Россия VLESS-83.166.236.32-018
+  - 🇷🇺 Россия VLESS-185.130.115.250-019
+  - 🇷🇺 Россия VLESS-static.cloud.api.nexusme.cc-020
   - 🇷🇺 Россия VLESS-81.163.22.118-021
-  - 🇷🇺 Россия VLESS-94.241.140.27-022
-  - 🇷🇺 Россия VLESS-94.241.140.27-023
-  - 🇷🇺 Россия VLESS-81.163.22.118-024
-  - 🇷🇺 Россия VLESS-rkn.gov.ru-025
-  - 🇷🇺 Россия VLESS-rkn.gov.ru-026
-  - 🇷🇺 Россия VLESS-rkn.gov.ru-027
-  - 🇷🇺 Россия VLESS-rkn.gov.ru-028
-  - 🇷🇺 Россия VLESS-rkn.gov.ru-029
-  - 🇷🇺 Россия VLESS-rkn.gov.ru-030
-  - 🇷🇺 Россия VLESS-rkn.gov.ru-031
+  - 🇷🇺 Россия VLESS-static.cloud.api.nexusme.cc-022
+  - 🇷🇺 Россия VLESS-81.163.22.118-023
+  - 🇷🇺 Россия VLESS-66.90.91.164-024
+  - 🇷🇺 Россия VLESS-66.90.91.164-025
+  - 🇷🇺 Россия VLESS-static.cloud.api.nexusme.cc-026
+  - 🇷🇺 Россия VLESS-static.cloud.api.nexusme.cc-027
+  - 🇷🇺 Россия VLESS-static.cloud.api.nexusme.cc-028
+  - 🇷🇺 Россия VLESS-66.90.91.164-029
+  - 🇷🇺 Россия VLESS-81.163.22.118-030
+  - 🇷🇺 Россия VLESS-static.cloud.api.nexusme.cc-031
   - 🇷🇺 Россия VLESS-rkn.gov.ru-032
   - 🇷🇺 Россия VLESS-rkn.gov.ru-033
   - 🇷🇺 Россия VLESS-rkn.gov.ru-034
-  - 🇩🇪 Германия SS-8.209.115.219-035
-  - 🇷🇺 Россия VLESS-ru-kz.x8lab.org-036
-  - 🇩🇪 Германия SS-64.204.147.216-037
-  - 🇪🇬 Египет SS-87.83.235.9-038
-  - 🇮🇸 Исландия SS-158.173.199.18-039
-  - 🇳🇱 Нидерланды SS-217.217.212.27-040
-  - 🇬🇧 Великобритания SS-82.153.62.154-041
-  - 🇪🇸 Испания SS-80.174.120.9-042
-  - 🇬🇧 Великобритания SS-82.153.62.181-043
-  - 🇺🇸 США SS-174.140.226.228-044
-  - 🇨🇭 Швейцария SS-178.83.209.27-045
-  - 🇳🇱 Нидерланды SS-217.217.212.18-046
-  - 🇳🇱 Нидерланды SS-leviko-nl1782.shopingggg.ir-047
-  - 🇳🇱 Нидерланды SS-89.222.112.201-048
-  - 🇳🇱 Нидерланды SS-188.221.171.18-049
-  - 🇬🇧 Великобритания SS-82.110.60.36-050
-  - 🇪🇸 Испания SS-80.174.120.18-051
-  - 🇬🇧 Великобритания SS-82.110.60.108-052
-  - 🇫🇷 Франция SS-178.93.91.9-053
-  - 🇫🇷 Франция SS-23.162.152.101-054
-  - 🇳🇱 Нидерланды SS-89.222.112.206-055
-  - 🇩🇪 Германия SS-151.242.31.171-056
-  - 🇩🇪 Германия SS-64.204.147.144-057
-  - 🇬🇧 Великобритания SS-82.153.233.72-058
-  - 🇷🇺 Россия SS-136.176.124.9-059
-  - 🇩🇪 Германия SS-64.204.147.234-060
-  - 🇬🇧 Великобритания SS-149.7.16.64-061
-  - 🇫🇷 Франция SS-38.109.228.250-062
+  - 🇷🇺 Россия VLESS-rkn.gov.ru-035
+  - 🇷🇺 Россия VLESS-rkn.gov.ru-036
+  - 🇷🇺 Россия VLESS-rkn.gov.ru-037
+  - 🇷🇺 Россия VLESS-rkn.gov.ru-038
+  - 🇷🇺 Россия VLESS-rkn.gov.ru-039
+  - 🇷🇺 Россия VLESS-rkn.gov.ru-040
+  - 🇷🇺 Россия VLESS-ru-kz.x8lab.org-041
+  - 🇩🇪 Германия SS-8.209.115.219-042
+  - 🇬🇧 Великобритания SS-185.176.206.18-043
+  - 🇳🇱 Нидерланды SS-leviko-nl1782.shopingggg.ir-044
+  - 🇺🇸 США SS-174.140.226.228-045
+  - 🇨🇭 Швейцария SS-178.94.213.9-046
+  - 🇨🇿 Чехия SS-152.233.16.130-047
+  - 🇳🇱 Нидерланды SS-217.217.212.27-048
+  - 🇦🇪 ОАЭ SS-151.247.88.27-049
+  - 🇬🇧 Великобритания SS-82.153.62.181-050
+  - 🇳🇱 Нидерланды SS-leviko-nl8644.shopingggg.ir-051
+  - 🇷🇺 Россия SS-136.176.124.9-052
+  - 🇬🇧 Великобритания SS-158.173.134.9-053
+  - 🇩🇪 Германия SS-64.204.147.108-054
+  - 🇳🇱 Нидерланды SS-147.90.31.18-055
+  - 🇺🇸 США SS-104.224.80.123-056
+  - 🇫🇷 Франция SS-178.93.91.18-057
+  - 🇳🇱 Нидерланды SS-217.217.212.45-058
+  - 🇮🇹 Италия SS-202.50.253.128-059
+  - 🇪🇸 Испания SS-93.177.115.81-060
+  - 🇩🇪 Германия SS-217.216.246.9-061
+  - 🇬🇧 Великобритания SS-172.99.190.13-062
+  - 🇮🇹 Италия SS-202.50.253.137-063
+  - 🇨🇭 Швейцария SS-178.94.213.18-064
+  - 🇬🇧 Великобритания SS-149.7.16.122-065
+  - 🇰🇿 Казахстан SS-136.176.125.9-066
+  - 🇳🇱 Нидерланды SS-89.222.112.201-067
+  - 🇳🇱 Нидерланды SS-188.221.171.18-068
+  - 🇫🇮 Финляндия SS-107.149.35.18-069
+  - 🇩🇪 Германия SS-64.204.147.216-070
+  - 🇳🇱 Нидерланды SS-217.217.212.36-071
+  - 🇺🇸 США SS-216.172.144.199-072
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇷🇺 Россия VLESS-95.129.236.171-001
-  - 🇷🇺 Россия VLESS-94.139.255.113-002
-  - 🇷🇺 Россия VLESS-79.174.92.10-003
-  - 🇷🇺 Россия VLESS-81.163.22.118-004
-  - 🇷🇺 Россия VLESS-188.225.62.37-005
-  - 🇷🇺 Россия VLESS-46.243.142.212-006
-  - 🇷🇺 Россия VLESS-81.163.22.118-007
-  - 🇷🇺 Россия VLESS-178.248.232.105-008
-  - 🇷🇺 Россия VLESS-45.9.24.38-009
-  - 🇷🇺 Россия VLESS-178.248.232.105-010
+  - 🇷🇺 Россия HYSTERIA2-ee.chick-chirik.com-001
+  - 🇷🇺 Россия VLESS-95.129.236.171-002
+  - 🇷🇺 Россия VLESS-81.163.22.118-003
+  - 🇷🇺 Россия VLESS-188.225.62.37-004
+  - 🇷🇺 Россия VLESS-193.58.179.194-005
+  - 🇷🇺 Россия VLESS-178.248.232.105-006
+  - 🇷🇺 Россия VLESS-178.248.232.105-007
+  - 🇷🇺 Россия VLESS-193.58.179.194-008
+  - 🇷🇺 Россия VLESS-193.58.179.194-009
+  - 🇷🇺 Россия VLESS-81.163.22.118-010
   - 🇷🇺 Россия VLESS-84.201.130.224-011
   - 🇷🇺 Россия VLESS-84.201.145.188-012
-  - 🇷🇺 Россия VLESS-83.166.236.32-013
-  - 🇷🇺 Россия VLESS-83.166.236.32-014
-  - 🇷🇺 Россия VLESS-158.160.199.84-015
-  - 🇷🇺 Россия VLESS-51.250.34.141-016
-  - 🇷🇺 Россия VLESS-185.130.115.250-017
-  - 🇷🇺 Россия VLESS-130.193.56.74-018
-  - 🇫🇷 Франция VLESS-89.208.113.16-019
-  - 🇷🇺 Россия VLESS-94.241.140.27-020
+  - 🇷🇺 Россия VLESS-130.193.56.74-013
+  - 🇷🇺 Россия VLESS-158.160.199.84-014
+  - 🇷🇺 Россия VLESS-83.166.236.32-015
+  - 🇫🇷 Франция VLESS-89.208.113.16-016
+  - 🇷🇺 Россия VLESS-51.250.34.141-017
+  - 🇷🇺 Россия VLESS-83.166.236.32-018
+  - 🇷🇺 Россия VLESS-185.130.115.250-019
+  - 🇷🇺 Россия VLESS-static.cloud.api.nexusme.cc-020
   - 🇷🇺 Россия VLESS-81.163.22.118-021
-  - 🇷🇺 Россия VLESS-94.241.140.27-022
-  - 🇷🇺 Россия VLESS-94.241.140.27-023
-  - 🇷🇺 Россия VLESS-81.163.22.118-024
-  - 🇷🇺 Россия VLESS-rkn.gov.ru-025
-  - 🇷🇺 Россия VLESS-rkn.gov.ru-026
-  - 🇷🇺 Россия VLESS-rkn.gov.ru-027
-  - 🇷🇺 Россия VLESS-rkn.gov.ru-028
-  - 🇷🇺 Россия VLESS-rkn.gov.ru-029
-  - 🇷🇺 Россия VLESS-rkn.gov.ru-030
-  - 🇷🇺 Россия VLESS-rkn.gov.ru-031
+  - 🇷🇺 Россия VLESS-static.cloud.api.nexusme.cc-022
+  - 🇷🇺 Россия VLESS-81.163.22.118-023
+  - 🇷🇺 Россия VLESS-66.90.91.164-024
+  - 🇷🇺 Россия VLESS-66.90.91.164-025
+  - 🇷🇺 Россия VLESS-static.cloud.api.nexusme.cc-026
+  - 🇷🇺 Россия VLESS-static.cloud.api.nexusme.cc-027
+  - 🇷🇺 Россия VLESS-static.cloud.api.nexusme.cc-028
+  - 🇷🇺 Россия VLESS-66.90.91.164-029
+  - 🇷🇺 Россия VLESS-81.163.22.118-030
+  - 🇷🇺 Россия VLESS-static.cloud.api.nexusme.cc-031
   - 🇷🇺 Россия VLESS-rkn.gov.ru-032
   - 🇷🇺 Россия VLESS-rkn.gov.ru-033
   - 🇷🇺 Россия VLESS-rkn.gov.ru-034
-  - 🇩🇪 Германия SS-8.209.115.219-035
-  - 🇷🇺 Россия VLESS-ru-kz.x8lab.org-036
-  - 🇩🇪 Германия SS-64.204.147.216-037
-  - 🇪🇬 Египет SS-87.83.235.9-038
-  - 🇮🇸 Исландия SS-158.173.199.18-039
-  - 🇳🇱 Нидерланды SS-217.217.212.27-040
-  - 🇬🇧 Великобритания SS-82.153.62.154-041
-  - 🇪🇸 Испания SS-80.174.120.9-042
-  - 🇬🇧 Великобритания SS-82.153.62.181-043
-  - 🇺🇸 США SS-174.140.226.228-044
-  - 🇨🇭 Швейцария SS-178.83.209.27-045
-  - 🇳🇱 Нидерланды SS-217.217.212.18-046
-  - 🇳🇱 Нидерланды SS-leviko-nl1782.shopingggg.ir-047
-  - 🇳🇱 Нидерланды SS-89.222.112.201-048
-  - 🇳🇱 Нидерланды SS-188.221.171.18-049
-  - 🇬🇧 Великобритания SS-82.110.60.36-050
-  - 🇪🇸 Испания SS-80.174.120.18-051
-  - 🇬🇧 Великобритания SS-82.110.60.108-052
-  - 🇫🇷 Франция SS-178.93.91.9-053
-  - 🇫🇷 Франция SS-23.162.152.101-054
-  - 🇳🇱 Нидерланды SS-89.222.112.206-055
-  - 🇩🇪 Германия SS-151.242.31.171-056
-  - 🇩🇪 Германия SS-64.204.147.144-057
-  - 🇬🇧 Великобритания SS-82.153.233.72-058
-  - 🇷🇺 Россия SS-136.176.124.9-059
-  - 🇩🇪 Германия SS-64.204.147.234-060
-  - 🇬🇧 Великобритания SS-149.7.16.64-061
-  - 🇫🇷 Франция SS-38.109.228.250-062
+  - 🇷🇺 Россия VLESS-rkn.gov.ru-035
+  - 🇷🇺 Россия VLESS-rkn.gov.ru-036
+  - 🇷🇺 Россия VLESS-rkn.gov.ru-037
+  - 🇷🇺 Россия VLESS-rkn.gov.ru-038
+  - 🇷🇺 Россия VLESS-rkn.gov.ru-039
+  - 🇷🇺 Россия VLESS-rkn.gov.ru-040
+  - 🇷🇺 Россия VLESS-ru-kz.x8lab.org-041
+  - 🇩🇪 Германия SS-8.209.115.219-042
+  - 🇬🇧 Великобритания SS-185.176.206.18-043
+  - 🇳🇱 Нидерланды SS-leviko-nl1782.shopingggg.ir-044
+  - 🇺🇸 США SS-174.140.226.228-045
+  - 🇨🇭 Швейцария SS-178.94.213.9-046
+  - 🇨🇿 Чехия SS-152.233.16.130-047
+  - 🇳🇱 Нидерланды SS-217.217.212.27-048
+  - 🇦🇪 ОАЭ SS-151.247.88.27-049
+  - 🇬🇧 Великобритания SS-82.153.62.181-050
+  - 🇳🇱 Нидерланды SS-leviko-nl8644.shopingggg.ir-051
+  - 🇷🇺 Россия SS-136.176.124.9-052
+  - 🇬🇧 Великобритания SS-158.173.134.9-053
+  - 🇩🇪 Германия SS-64.204.147.108-054
+  - 🇳🇱 Нидерланды SS-147.90.31.18-055
+  - 🇺🇸 США SS-104.224.80.123-056
+  - 🇫🇷 Франция SS-178.93.91.18-057
+  - 🇳🇱 Нидерланды SS-217.217.212.45-058
+  - 🇮🇹 Италия SS-202.50.253.128-059
+  - 🇪🇸 Испания SS-93.177.115.81-060
+  - 🇩🇪 Германия SS-217.216.246.9-061
+  - 🇬🇧 Великобритания SS-172.99.190.13-062
+  - 🇮🇹 Италия SS-202.50.253.137-063
+  - 🇨🇭 Швейцария SS-178.94.213.18-064
+  - 🇬🇧 Великобритания SS-149.7.16.122-065
+  - 🇰🇿 Казахстан SS-136.176.125.9-066
+  - 🇳🇱 Нидерланды SS-89.222.112.201-067
+  - 🇳🇱 Нидерланды SS-188.221.171.18-068
+  - 🇫🇮 Финляндия SS-107.149.35.18-069
+  - 🇩🇪 Германия SS-64.204.147.216-070
+  - 🇳🇱 Нидерланды SS-217.217.212.36-071
+  - 🇺🇸 США SS-216.172.144.199-072
 rule-providers:
   ru-rules:
     type: http
